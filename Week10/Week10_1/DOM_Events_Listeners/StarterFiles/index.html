@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Show Page</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <article class="ticket">
+      <header class="poster">
+        <p class="presents">The Fillmore East presents</p>
+        <h1 class="billing" id="billing"></h1>
+        <p class="where-when" id="where-when"></p>
+      </header>
+
+      <p class="status" id="status"></p>
+
+      <section class="order">
+        <h2>Your order</h2>
+
+        <p class="line" id="price-line"></p>
+        <p class="line" id="fee-line"></p>
+        <p class="line discount" id="discount-line"></p>
+        <p class="line discount" id="promo-line"></p>
+
+        <p class="total">
+          <span>Total</span>
+          <strong id="total"></strong>
+        </p>
+
+        <p class="fine-print" id="fine-print"></p>
+      </section>
+
+      <section class="controls">
+        <div class="qty">
+          <span class="qty-label">Tickets</span>
+          <button id="minus" type="button" aria-label="One fewer ticket">
+            −
+          </button>
+          <span class="count" id="count"></span>
+          <button id="plus" type="button" aria-label="One more ticket">
+            +
+          </button>
+        </div>
+
+        <div class="promo">
+          <label for="promo">Promo code</label>
+          <input id="promo" type="text" placeholder="Try FRIEND" />
+          <p class="promo-msg" id="promo-msg"></p>
+        </div>
+
+        <button class="roll" id="roll" type="button">
+          Roll a different show
+        </button>
+      </section>
+
+      <section class="lineup-wrap">
+        <h2>Running order</h2>
+        <ul class="lineup" id="lineup"></ul>
+        <p class="tagline" id="tagline"></p>
+      </section>
+    </article>
+
+    <script>
+            const headliners = [
+              "Bad Moon Rising",
+              "Velvet Static",
+              "Dial Tone",
+              "Mountain Time",
+              "Kerosene Club",
+              "The Paper Cuts",
+            ];
+
+            const supports = [
+              "Low Ceiling",
+              "The Ferry Lights",
+              "Tiny Mirrors",
+              "Garden State Radio",
+            ];
+
+            const djs = ["DJ Shortwave", "DJ Halfmoon", "DJ Ferry"];
+
+            const venues = [
+              "The Fillmore East",
+              "Rough Trade",
+              "Brooklyn Steel",
+              "Market Hotel",
+            ];
+
+            const nights = ["Thu 12 Nov", "Fri 13 Nov", "Sat 14 Nov"];
+
+            const accents = [
+              "#e0504f",
+              "#2f6f4e",
+              "#3b4c9c",
+              "#b4622a",
+              "#6b3f7a",
+            ];
+
+            const taglines = [
+              "Strictly 18+. No re-entry.",
+              "Late set. Bring earplugs.",
+              "All ages until 10pm.",
+              "Sold out three times running.",
+            ];
+
+            function pickRandom(list) {
+              return list[Math.floor(Math.random() * list.length)];
+            }
+
+            function randomBetween(min, max) {
+              return Math.floor(Math.random() * (max - min + 1)) + min;
+            }
+
+            let headliner;
+            let support;
+            let dj;
+            let venue;
+            let night;
+            let doors;
+            let ticketPrice;
+            let tagline;
+            let accent;
+
+            let quantity = 2;
+            let promoApplied = false;
+
+            function render(){
+              const ticketLedt=capacity-ticketsold
+              const issoldout=ticketsLeft===0
+              const isAlmostSoldOut = ticketsLeft <10
+            }
+
+
+      /*
+
+            function renderPage() {
+              document.getElementById("billing").textContent = headliner;
+              document.getElementById("where-when").textContent =
+                `${venue} · ${night} · Doors ${doors}:00`;
+
+              document.getElementById("tagline").textContent = tagline;
+
+              document.querySelector(".poster").style.backgroundColor = accent;
+
+              const lineup = document.getElementById("lineup");
+              lineup.replaceChildren();
+
+              [dj, support, headliner].forEach(function (artist) {
+                const li = document.createElement("li");
+                li.textContent = artist;
+                lineup.appendChild(li);
+              });
+
+              document.getElementById("count").textContent = quantity;
+
+              const subtotal = ticketPrice * quantity;
+              const fee = 5 * quantity;
+              const discount = quantity >= 4 ? subtotal * 0.1 : 0;
+              const promoDiscount = promoApplied ? subtotal * 0.15 : 0;
+              const total = subtotal + fee - discount - promoDiscount;
+
+              document.getElementById("price-line").textContent =
+                `Tickets: $${ticketPrice} × ${quantity} = $${subtotal.toFixed(2)}`;
+
+              document.getElementById("fee-line").textContent =
+                `Booking fee: $${fee.toFixed(2)}`;
+
+              document.getElementById("discount-line").textContent =
+                discount > 0 ? `Group discount: -$${discount.toFixed(2)}` : "";
+
+              document.getElementById("promo-line").textContent =
+                promoDiscount > 0 ? `Promo discount: -$${promoDiscount.toFixed(2)}` : "";
+
+              document.getElementById("total").textContent =
+                `$${total.toFixed(2)}`;
+
+              document.getElementById("fine-print").textContent =
+                "All sales are final.";
+
+              document.getElementById("status").textContent =
+                quantity >= 4 ? "Group discount applied!" : "Tickets available";
+
+              document.getElementById("minus").disabled = quantity <= 1;
+              document.getElementById("plus").disabled = quantity >= 10;
+            }
+
+            function rollNewShow() {
+              headliner = pickRandom(headliners);
+              support = pickRandom(supports);
+              dj = pickRandom(djs);
+              venue = pickRandom(venues);
+              night = pickRandom(nights);
+              doors = randomBetween(18, 21);
+              ticketPrice = randomBetween(20, 80);
+              tagline = pickRandom(taglines);
+              accent = pickRandom(accents);
+
+              quantity = 2;
+              promoApplied = false;
+
+              document.getElementById("promo").value = "";
+              document.getElementById("promo-msg").textContent = "";
+
+              renderPage();
+            }
+
+            document.getElementById("minus").addEventListener("click", function () {
+              if (quantity > 1) {
+                quantity--;
+                renderPage();
+              }
+            });
+
+            document.getElementById("plus").addEventListener("click", function () {
+              if (quantity < 10) {
+                quantity++;
+                renderPage();
+              }
+            });
+
+            document.getElementById("promo").addEventListener("input", function () {
+              const code = this.value.trim().toUpperCase();
+
+              promoApplied = code === "FRIEND";
+
+              document.getElementById("promo-msg").textContent =
+                code === ""
+                  ? ""
+                  : promoApplied
+                    ? "Promo code applied!"
+                    : "Invalid promo code";
+
+              renderPage();
+            });
+
+            document.getElementById("roll").addEventListener("click", rollNewShow);
+
+            rollNewShow();
+    </script>
+  </body>
+</html>
