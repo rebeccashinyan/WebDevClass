@@ -24,19 +24,225 @@
     <main class="case-study-main case-study-shell">
       <article aria-labelledby="goal-mountain-heading">
         <div class="case-study-intro">
+          <p>AI Product Design / Agentic UX</p>
           <h1 id="goal-mountain-heading">Goal Mountain</h1>
+          <p>
+            An AI goal companion that turns long-term ambitions into adaptive,
+            actionable plans.
+          </p>
+          <div class="case-study-hero-images">
+            <img
+              src="../img/case-studies/goal-mountain/mvp-intake-1.png"
+              alt="Starting a new mountain from a plain-language goal"
+              width="320"
+              height="180"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/hero-mountains-grid.png"
+              alt="An overview of several goal mountains in progress"
+              width="320"
+              height="241"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/mvp-mountain.png"
+              alt="A mountain route with milestones leading to the summit"
+              width="320"
+              height="167"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/hero-first-week.png"
+              alt="The first weekly plan generated for a mountain"
+              width="320"
+              height="233"
+            />
+          </div>
         </div>
 
         <section id="overview" aria-labelledby="overview-heading">
           <h2 id="overview-heading">01 — Overview</h2>
+          <p>
+            Goal Mountain is an AI-powered goal-achievement web app that
+            transforms long-term ambitions into personalized mountain journeys.
+            Each goal becomes a mountain, major stages become milestones, and a
+            measurable outcome becomes the summit.
+          </p>
+          <p>
+            AI act as the guide, strategist, researcher, planner, companion to
+            help the users turn their vague ambition into measurable outcome and
+            structure route, making personalized weekly plan, and record the daily
+            progress check-in. It has the long term behavior memory to do the
+            automatic reflection and adjust the plans at any time.
+          </p>
+          <ul class="case-study-facts">
+            <li>
+              <strong>Your role:</strong> Product strategy, UX and UI design, AI
+              interaction design, Agent and data architecture, Frontend
+              implementation, Prompt design and evaluation planning
+            </li>
+            <li><strong>Project type:</strong> self-initiated project</li>
+            <li><strong>Timeline:</strong> June–July 2026 · Ongoing MVP</li>
+            <li>
+              <strong>Main tools:</strong> Figma, Next.js, TypeScript, Tailwind
+              CSS, Supabase, OpenAI API, GitHub, Claude Code
+            </li>
+            <li>
+              <strong>Current status:</strong> MVP complete, in self-testing; next
+              step is user testing
+            </li>
+          </ul>
         </section>
 
         <section id="problem" aria-labelledby="problem-heading">
           <h2 id="problem-heading">02 — The Problem</h2>
+          <p>There are three challenges I work on for Goal Mountain:</p>
+          <ol>
+            <li>
+              <h3>Long-Term Goals Lack a Clear, Prioritized Route</h3>
+              <p>
+                People may know what they want to achieve, but large goals are
+                difficult to translate into clear, manageable, and prioritized
+                steps. Without a clear route, it is hard to know where to start or
+                what to focus on next.
+              </p>
+            </li>
+            <li>
+              <h3>Static Plans Cannot Keep Up With Real-Life Change</h3>
+              <p>
+                Long-term goals rarely go exactly as planned. When users fall
+                behind, encounter new constraints, or progress differently than
+                expected, fixed plans quickly become outdated.
+              </p>
+            </li>
+            <li>
+              <h3>Guidance Does Not Learn From the User Over Time</h3>
+              <p>
+                One-off guidance lacks an ongoing understanding of the user’s
+                current state, past progress, recurring blockers, and what has or
+                has not worked. Without learning from this history, future advice
+                and plans cannot meaningfully adapt.
+              </p>
+            </li>
+          </ol>
         </section>
 
         <section id="research" aria-labelledby="research-heading">
           <h2 id="research-heading">03 — Research &amp; Product Opportunity</h2>
+          <h3>Secondary Research</h3>
+          <ol>
+            <li>
+              <h4>
+                Long-term goals become more actionable when progress is made
+                proximal and concrete
+              </h4>
+              <p><strong>Evidence / Finding</strong></p>
+              <p>
+                Research suggests that proximal subgoals can make distant outcomes
+                feel more manageable by creating nearer indicators of progress and
+                strengthening self-efficacy. Beyond setting a goal,
+                implementation-intention research shows that specifying when,
+                where, and how an action will occur helps bridge the gap between
+                intention and behavior; a meta-analysis of 94 independent tests
+                found a medium-to-large positive effect on goal attainment.
+              </p>
+              <p><strong>Product Implication</strong></p>
+              <p>
+                Goal Mountain should break a long-term goal into meaningful
+                milestones, then translate the current priority into concrete,
+                context-specific actions in the weekly plan.
+              </p>
+            </li>
+            <li>
+              <h4>
+                Effective goal pursuit requires a feedback loop, not a fixed plan
+              </h4>
+              <p><strong>Evidence / Finding</strong></p>
+              <p>
+                Research suggests that plans become less effective when they no
+                longer reflect actual progress or changing conditions. Rather than
+                treating every deviation as a reason for immediate replanning,
+                self-regulation research supports evaluating performance and
+                emerging barriers, then using that feedback to adjust subsequent
+                actions and future plans when needed.
+              </p>
+              <p><strong>Product Implication</strong></p>
+              <p>
+                Goal Mountain should use progress tracking and reflection to
+                create a feedback loop: surfacing meaningful patterns and blockers
+                to the user while also using that evidence to adapt future weekly
+                plans when needed.
+              </p>
+            </li>
+            <li>
+              <h4>
+                Long-term guidance becomes more valuable when it learns across
+                interactions
+              </h4>
+              <p><strong>Evidence / Finding</strong></p>
+              <p>
+                Research suggests that persistent context allows AI guidance to
+                build on prior interactions rather than treating each session as a
+                new starting point. This can support more personalized responses
+                over time while reducing the effort required for users to
+                repeatedly re-establish relevant context.
+                (<a href="https://arxiv.org/abs/2603.20939">Hao et al., 2026</a>)
+              </p>
+              <p><strong>Product Implication</strong></p>
+              <p>
+                Goal Mountain should retain meaningful context across the user’s
+                journey so future planning and guidance can build on what the
+                system has already learned, without requiring users to repeatedly
+                explain their goal and situation.
+              </p>
+            </li>
+          </ol>
+          <h4>
+            Supporting Insight — Timely support can reinforce accountability
+            without becoming intrusive
+          </h4>
+          <p><strong>Evidence / Finding</strong></p>
+          <p>
+            Research suggests that progress monitoring is more effective when
+            outcomes are reported or made visible to others, supporting a role for
+            perceived accountability. Proactive support is most useful when
+            delivered at moments of need and receptivity rather than continuously,
+            since excessive prompting can create intervention burden.
+          </p>
+          <p><strong>Product Implication</strong></p>
+          <p>
+            Goal Mountain should use lightweight, context-sensitive check-ins to
+            reinforce accountability without becoming intrusive.
+          </p>
+          <h3>From research principles to product design</h3>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Research principle</th>
+                <th scope="col">Product response</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Make progress concrete</th>
+                <td>Mountain → Milestones → Summit</td>
+              </tr>
+              <tr>
+                <th scope="row">Adapt from feedback</th>
+                <td>Weekly Plan + Progress Tracking + Insights</td>
+              </tr>
+              <tr>
+                <th scope="row">Learn across interactions</th>
+                <td>Reflection + Long-Term Memory</td>
+              </tr>
+              <tr>
+                <th scope="row">Support accountability without intrusion</th>
+                <td>Contextual AI Guide check-ins</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Together, these principles defined the first product model I moved
+            into prototyping.
+          </p>
         </section>
 
         <section
@@ -46,16 +252,446 @@
           <h2 id="first-product-concept-heading">
             04 — Translating Research into the First Product Concept
           </h2>
+          <p>
+            Based on these principles, I designed the first end-to-end experience
+            around three layers: a Mountain that makes the long-term route
+            visible, a Weekly Plan that translates the current milestone into
+            action, and a feedback loop that uses progress, reflection, and memory
+            to adapt future guidance.
+          </p>
+          <div class="case-study-wireframes">
+            <img
+              src="../img/case-studies/goal-mountain/concept-1.png"
+              alt="Early wireframe of a mountain route with milestones"
+              width="460"
+              height="619"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/concept-2.png"
+              alt="Early wireframe of the all-mountains overview"
+              width="460"
+              height="382"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/concept-3.png"
+              alt="Early wireframe of the conversational intake"
+              width="460"
+              height="370"
+            />
+            <img
+              src="../img/case-studies/goal-mountain/concept-4.png"
+              alt="Early wireframe of the weekly plan and insights"
+              width="460"
+              height="763"
+            />
+          </div>
+          <p>
+            At this stage, the core product model worked conceptually. The harder
+            Human–AI interaction problems only became visible once I implemented
+            and started using the flow.
+          </p>
         </section>
 
         <section id="refinements" aria-labelledby="refinements-heading">
           <h2 id="refinements-heading">
             05 — Refining the Human–AI Planning Experience
           </h2>
+          <p>
+            Once I implemented the first flow and began self-testing it across
+            different goals, a second layer of problems became visible.
+          </p>
+          <p>
+            The challenge was no longer only what Goal Mountain should do, but how
+            the AI should behave while doing it: how much it should ask, how much
+            control it should have over a plan, and how adaptation could happen
+            without becoming intrusive or unpredictable.
+          </p>
+          <ol>
+            <li>
+              <h3>Make the route useful without over-interviewing the user</h3>
+              <p>
+                Early versions of the Mountain intake tried to gather enough
+                context upfront to make the first route highly personalized. In
+                self-testing, however, the conversation could start to feel like a
+                form hidden inside chat bubbles, with the AI asking about
+                information that was useful but not always necessary before
+                generation.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/intake-early.png"
+                  alt="Early intake conversation with many follow-up questions"
+                  width="600"
+                  height="484"
+                />
+                <figcaption>Before</figcaption>
+              </figure>
+              <p>
+                I shifted the intake from collecting maximum context to
+                identifying minimum viable understanding. Before asking another
+                question, the system considers whether the answer would materially
+                change the milestones, sequencing, pacing, feasibility, or a
+                critical constraint.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/intake-current.png"
+                  alt="Current intake conversation with fewer, higher-value turns"
+                  width="600"
+                  height="576"
+                />
+                <figcaption>After</figcaption>
+              </figure>
+              <p>
+                The current flow prioritizes roughly 3–4 high-value follow-up
+                turns. Users provide facts about their situation; domain judgments
+                such as the appropriate milestones or progression remain the
+                responsibility of the AI. When users are unsure, the system can
+                make a revisitable recommendation rather than repeatedly asking
+                them to decide.
+              </p>
+              <p>
+                <strong>Design principle: Minimum viable understanding, not
+                maximum information.</strong>
+              </p>
+            </li>
+            <li>
+              <h3>Treat AI-generated plans as proposals users can steer</h3>
+              <p>
+                The Weekly Plan introduced a different problem. Initially, when
+                the AI-generated plan felt wrong, the most visible correction path
+                was Discuss with AI—even for simple changes such as moving or
+                shortening one task.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/plan-discuss.png"
+                  alt="Weekly plan where Discuss with AI is the main correction path"
+                  width="600"
+                  height="433"
+                />
+                <figcaption>Before</figcaption>
+              </figure>
+              <p>
+                I realized that conversation should be an escalation path, not the
+                default interface for every AI-assisted action.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/plan-controls.png"
+                  alt="Draft plan with direct task controls and plan-level steering"
+                  width="600"
+                  height="487"
+                />
+                <figcaption>After</figcaption>
+              </figure>
+              <p>
+                Every weekly plan now begins as a Draft. Users can review and
+                modify it before pressing Start this week; only then does it
+                become Active and begin producing tracking data and behavioral
+                evidence.
+              </p>
+              <p>I also separated corrections by intent:</p>
+              <ul>
+                <li>Edit — I know exactly what should change.</li>
+                <li>Replace — I want an alternative.</li>
+                <li>Remove — This task is unnecessary.</li>
+                <li>
+                  Change strategy / Change availability — The week needs broader
+                  adjustment.
+                </li>
+                <li>
+                  Discuss with AI — I have complex context that requires
+                  reasoning.
+                </li>
+              </ul>
+              <p>
+                AI-assisted edits also preserve boundaries. For example, replacing
+                a 20-minute task should not silently turn it into a two-hour task
+                unless the user explicitly accepts that change.
+              </p>
+              <p><strong>AI proposes → human steers → human commits.</strong></p>
+            </li>
+            <li>
+              <h3>Let guidance learn progressively—and show what changed</h3>
+              <p>
+                Adaptation creates another tension: the plan should respond to
+                reality, but an AI that continuously rewrites user commitments can
+                quickly become unpredictable.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/proposed-revisions.png"
+                  alt="Proposed revisions shown against the current schedule"
+                  width="600"
+                  height="560"
+                />
+                <figcaption>Before</figcaption>
+              </figure>
+              <p>
+                Meaningful AI-generated plan changes therefore become Proposed
+                Revisions rather than silently replacing the current schedule.
+                Users can review what changed before choosing to apply it.
+              </p>
+              <p>
+                I applied the same low-friction principle to behavioral learning.
+                Instead of requiring per-task time tracking or a manual weekly
+                reflection, Goal Mountain captures lightweight signals—Done /
+                Missed and whether the day’s workload felt lighter, appropriate,
+                or heavier. Earlier iterations deliberately removed more
+                burdensome logging because they risked turning the product into a
+                timesheet.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/checkin-signals.png"
+                  alt="Daily check-in signals feeding reflection and long-term memory"
+                  width="600"
+                  height="526"
+                />
+                <figcaption>After</figcaption>
+              </figure>
+              <p>
+                These signals feed automatic reflection and long-term memory,
+                which then inform future plans. The next Draft surfaces What
+                changed from last week, making adaptation visible rather than
+                leaving users to guess why the AI changed its recommendation.
+              </p>
+              <p>
+                <strong>Plan → Act → Check in → Reflect → Remember →
+                Adapt</strong>
+              </p>
+              <p>
+                <strong>Design principle: Personalization should become richer
+                through use, while meaningful AI changes remain visible and
+                controllable.</strong>
+              </p>
+            </li>
+          </ol>
         </section>
 
         <section id="current-mvp" aria-labelledby="current-mvp-heading">
           <h2 id="current-mvp-heading">06 — The Current MVP</h2>
+          <p>
+            The MVP connects long-term direction, weekly action, lightweight
+            progress signals, and long-term AI memory into one adaptive loop.
+          </p>
+          <p><strong>Understand → Plan → Act → Learn → Adapt</strong></p>
+          <ol class="case-study-learning-loop">
+            <li>
+              <p><strong>Build enough context to shape the route</strong></p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-intake-2.png"
+                alt="A conversational intake collecting the goal and its constraints"
+                width="330"
+                height="337"
+              />
+            </li>
+            <li>
+              <p>
+                <strong>Turn the goal into a route and actionable week</strong>
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-mountain.png"
+                alt="A mountain route with milestones leading to the summit"
+                width="300"
+                height="157"
+              />
+              <img
+                src="../img/case-studies/goal-mountain/hero-first-week.png"
+                alt="The first weekly plan generated from that route"
+                width="330"
+                height="240"
+              />
+            </li>
+            <li>
+              <p><strong>Take action, check in, and steer</strong></p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-loop-day.png"
+                alt="A single day in the weekly plan with its check-in controls"
+                width="72"
+                height="415"
+              />
+              <img
+                src="../img/case-studies/goal-mountain/mvp-loop-week.png"
+                alt="The active weekly plan alongside the AI Guide"
+                width="530"
+                height="299"
+              />
+            </li>
+            <li>
+              <p><strong>Turn progress into insights and memory</strong></p>
+              <figure>
+                <figcaption>FOR THE USER</figcaption>
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-loop-insights.png"
+                  alt="The Insights view summarising the user&#x27;s week"
+                  width="300"
+                  height="417"
+                />
+              </figure>
+              <figure>
+                <figcaption>FOR THE SYSTEM</figcaption>
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-loop-memory.png"
+                  alt="The memory profile the system keeps about the user"
+                  width="275"
+                  height="321"
+                />
+              </figure>
+            </li>
+            <li>
+              <p><strong>Use that context to shape what comes next</strong></p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-loop-next-week.png"
+                alt="The next weekly draft showing what changed from last week"
+                width="360"
+                height="344"
+              />
+            </li>
+          </ol>
+          <ol class="case-study-mvp-steps">
+            <li>
+              <h3>Turn an ambition into a route</h3>
+              <p><strong>From vague ambition to a grounded route</strong></p>
+              <p>
+                The user starts with a goal, not a form. After collecting only the
+                context that materially affects the route, Goal Mountain
+                researches the domain and generates a personalized sequence of
+                milestones leading to a measurable summit.
+              </p>
+              <p>Conversation</p>
+              <h4>Conversational intake</h4>
+              <p>
+                Captures goal, starting point, timing, capacity, and critical
+                constraints.
+              </p>
+              <div class="case-study-intake-screens">
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-intake-1.png"
+                  alt="Starting a new mountain from a plain-language goal"
+                  width="525"
+                  height="296"
+                />
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-intake-2.png"
+                  alt="Intake conversation collecting the context that shapes the route"
+                  width="480"
+                  height="490"
+                />
+              </div>
+              <p>Grounding</p>
+              <h4>Research-grounded generation</h4>
+              <p>Uses external domain knowledge to shape realistic stages.</p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-research.png"
+                alt="Research-grounded milestone generation"
+                width="600"
+                height="480"
+              />
+              <p>Route</p>
+              <h4>Mountain journey</h4>
+              <p>
+                Makes the long-term route visible before the user starts planning
+                individual tasks.
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-mountain.png"
+                alt="The mountain overview with milestones leading to a summit"
+                width="600"
+                height="313"
+              />
+            </li>
+            <li>
+              <h3>Turn the current milestone into a plan the user controls</h3>
+              <p><strong>AI proposes. The user remains in control.</strong></p>
+              <p>
+                Weekly plans begin as drafts rather than commitments. Users can
+                directly manipulate individual tasks, steer broader strategy, or
+                bring complex context into the AI Guide before activating the
+                week.
+              </p>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-draft.png"
+                  alt="The weekly plan draft, from AI proposal to committed week"
+                  width="680"
+                  height="310"
+                />
+                <figcaption>Weekly Plan Draft state</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../img/case-studies/goal-mountain/mvp-replace.png"
+                  alt="Replacing one task and previewing the updated draft"
+                  width="600"
+                  height="523"
+                />
+                <figcaption>
+                  AI proposal → Replace → Preview → Updated draft
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <h3>Learn from progress without adding tracking burden</h3>
+              <p><strong>Lightweight feedback, only when it is useful</strong></p>
+              <p>
+                Once a plan is active, users provide lightweight signals through
+                Done / Missed and workload feedback. A clean day closes without
+                conversation; when tasks are missed or the load feels heavier, the
+                Guide can step in with a contextual follow-up.
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-progress.png"
+                alt="Daily progress signals and a contextual follow-up from the Guide"
+                width="680"
+                height="365"
+              />
+            </li>
+            <li>
+              <h3>Show the learning loop</h3>
+              <p><strong>The system gets more useful through use</strong></p>
+              <p>
+                Progress is not only recorded—it becomes context. Automatic
+                reflection extracts patterns from the user’s actual week,
+                long-term memory preserves useful signals, and future plans use
+                that history to adapt. The next draft then makes those changes
+                visible instead of silently rewriting the user’s schedule.
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-learning.png"
+                alt="Daily signals feeding reflection, memory, and the adapted next draft"
+                width="600"
+                height="544"
+              />
+            </li>
+            <li>
+              <h3>One guide, grounded in the user’s journey</h3>
+              <h4>Contextual AI Guide</h4>
+              <p>
+                The same Guide can reason within one mountain or across multiple
+                goals, using the user’s real plan, progress, reflection, and
+                memories as context.
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-guide.png"
+                alt="The AI Guide reasoning across a mountain and its weekly plan"
+                width="680"
+                height="229"
+              />
+              <h4>Strategic Intelligence</h4>
+              <p>
+                Insights turn accumulated journey data into patterns, bottlenecks,
+                risks, trade-offs, and higher-level strategic guidance.
+              </p>
+              <img
+                src="../img/case-studies/goal-mountain/mvp-insights.png"
+                alt="The insights view with patterns, bottlenecks, and trade-offs"
+                width="510"
+                height="713"
+              />
+            </li>
+          </ol>
         </section>
       </article>
     </main>
