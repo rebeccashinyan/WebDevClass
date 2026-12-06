@@ -37,75 +37,76 @@
   }
 
   /* Projects page */
-  .motion-section,
-  .projects-section {
-    padding: 2.5rem 1.25rem;
+  .projects-nav {
+    flex-flow: row wrap;
+    gap: 6px 16px;
+    padding: 12px 0;
   }
 
-  /* stack the video columns */
+  .projects-nav ul {
+    gap: 14px;
+    padding-right: 0;
+  }
+
+  .motion-section {
+    padding: 28px 0 40px;
+  }
+
+  .motion-inner {
+    width: 90%;
+  }
+
   .video-grid {
     flex-direction: column;
-    gap: 1rem;
+    gap: 16px;
   }
 
   .video-column {
-    width: 100%;
+    flex: none;
     height: auto;
-    flex: 0 0 auto;
-    gap: 1rem;
   }
 
-  .video-tile {
+  .video-tile,
+  .video-tile.tall {
+    flex: none;
     height: auto;
-    flex: 0 0 auto;
+    aspect-ratio: 16 / 9;
   }
 
-  /* stack project categories and cards */
-  .project-row {
+  .projects-title h1 {
+    font-size: 68px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .project-meta h3 {
+    font-size: 34px;
+    line-height: 38px;
+  }
+
+  .project-group--data {
+    padding-bottom: 40px;
+  }
+
+  .projects-footer-inner {
     flex-direction: column;
-    gap: 1rem;
   }
 
-  .project-list,
-  .data-list {
-    flex-direction: column;
-    width: 100%;
-    gap: 1rem;
+  .projects-footer-actions {
+    padding-top: 0;
+    text-align: left;
   }
 
-  .project-card,
-  .data-list .project-card {
-    width: 100%;
-    min-height: 0;
-  }
-
-  /* return the category headings to normal orientation */
-  .category-label {
-    width: 100%;
-    height: auto;
+  .projects-footer .footer-links {
     justify-content: flex-start;
   }
 
-  .product-category {
-    position: static;
-    width: auto;
-    transform: none;
-    font-size: 1.75rem;
-  }
-
-  .data-category {
-    align-self: flex-start;
-    order: -1;
-    font-size: 1.75rem;
-  }
-
-  .projects-section h2 {
-    text-align: left;
-    font-size: 2rem;
-  }
-
-  .project-sticker {
-    display: none;
+  .projects-footer .footer-links a {
+    min-width: 0;
+    padding-right: 0;
   }
 
   /* About page */
