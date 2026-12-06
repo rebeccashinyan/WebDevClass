@@ -1,0 +1,996 @@
+/* Shared website colors */
+:root {
+  --color-background: #f4f1eb;
+  --color-paper: #f3eadd;
+  --color-text: #333;
+  --color-green: #203f23;
+  --color-green-hover: #365b38;
+  --color-border: #c4c4c4;
+  --color-white: #fff;
+  --color-video: #222;
+  --color-placeholder: #ddd;
+  --contact-bg: var(--color-paper);
+  --contact-text: var(--color-green);
+  --contact-border: var(--color-border);
+  --contact-white: var(--color-white);
+  --contact-hover: var(--color-green-hover);
+}
+
+/* global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+}
+
+/* desktop layout */
+/* header */
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 6%;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+header ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem;
+}
+
+header a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.about-section {
+  position: relative;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8%;
+  padding: 4rem 10%;
+}
+
+.profile-photo {
+  position: relative;
+  width: 28%;
+  margin-left: 0;
+  flex-shrink: 0;
+}
+
+.intro-paper {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.portrait-photo {
+  position: absolute;
+  top: 12%;
+  left: 12%;
+  width: 81%;
+  height: auto;
+}
+
+/* add hover effect to porfile photo */
+.profile-photo {
+  transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.03);
+}
+
+.about-text {
+  position: relative;
+  width: 48%;
+  max-width: 40rem;
+}
+
+.about-text h2 {
+  margin: 0 0 2.5rem;
+  font-size: 3rem;
+  color: var(--color-green);
+}
+
+.about-text p {
+  margin: 0 0 1.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #45483f;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* rectangle behind the introduction */
+.intro-background {
+  position: absolute;
+  top: -2.5rem;
+  bottom: -2.5rem;
+  left: -6rem;
+  right: -5rem;
+  background-color: var(--color-paper);
+  z-index: 0;
+}
+
+/* keep the text above the rectangle */
+.about-text h2,
+.about-text p {
+  position: relative;
+  z-index: 1;
+}
+
+.floral-wall {
+  position: absolute;
+  top: -2.5rem;
+  right: -2.5rem;
+  width: 8rem;
+  height: auto;
+  z-index: 2;
+}
+
+/* start working on skills section */
+.skills-section {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 3%;
+  padding: 4rem 10%;
+}
+
+.skills-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 90%;
+  flex-shrink: 0;
+}
+
+/* stretch paper background to fit each card */
+.skill-card {
+  position: relative;
+  width: 31%;
+  min-height: 25rem;
+  padding: 4.5rem 1.25rem 2rem;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.design-card {
+  background-image: url("../img/decorations/design notes.png");
+}
+
+.build-card {
+  background-image: url("../img/decorations/build notes.png");
+}
+
+.analyze-card {
+  background-image: url("../img/decorations/analyze notes.png");
+}
+
+.skill-card h3 {
+  position: absolute;
+  top: -1rem;
+  right: 4%;
+  width: 85%;
+  max-width: 16rem;
+  height: 4rem;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 1.5rem;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-green);
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+/* pink tape */
+.design-card h3 {
+  background-image: url("../img/decorations/design tape.png");
+}
+
+/* beige tape*/
+.build-card h3 {
+  background-image: url("../img/decorations/analyze tape.png");
+}
+
+/* blue tape */
+.analyze-card h3 {
+  background-image: url("../img/decorations/build tape.png");
+}
+
+/* big skills section title */
+.skills-label {
+  width: 7%;
+  height: 10rem;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: -2rem;
+}
+
+/* skills section title */
+.skills-label h2 {
+  width: 10rem;
+  flex-shrink: 0;
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--color-green);
+  transform: rotate(90deg);
+}
+
+.build-card .github-widget {
+  display: block;
+  width: 92%;
+  height: auto;
+  margin: 1.25rem auto 0;
+}
+
+/* shared sticker styles */
+.skill-sticker {
+  position: absolute;
+  display: block;
+  height: auto;
+  z-index: 1;
+}
+
+/* design: ink and pen */
+.ink-sticker {
+  width: 28%;
+  left: 8%;
+  bottom: 28%;
+}
+
+/* design: paint palette */
+.paint-sticker {
+  width: 35%;
+  right: 24%;
+  bottom: 18%;
+}
+
+/* design: planner overlapping the paper edge */
+.planner-sticker {
+  width: 68%;
+  right: -8%;
+  bottom: -9%;
+  transform: rotate(-12deg);
+}
+
+/* design: bow at the bottom-left corner */
+.bow-sticker {
+  width: 42%;
+  left: -16%;
+  bottom: -6%;
+}
+
+/* analyze: bar chart */
+.stats1-sticker {
+  width: 31%;
+  left: 17%;
+  bottom: 4%;
+}
+
+/* analyze: scatter plot */
+.stats2-sticker {
+  width: 35%;
+  right: 6%;
+  bottom: 24%;
+}
+
+/* analyze: magnifier over the charts */
+.magnifier-sticker {
+  width: 38%;
+  right: 10%;
+  bottom: 4%;
+  z-index: 2;
+}
+
+/* add hover effects to skills cards */
+.skill-card {
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: rotate(1deg);
+}
+
+/* start working on journey section */
+.company-logo {
+  display: block;
+  width: 6rem;
+  height: auto;
+  margin: 1rem 0 0 auto;
+}
+
+.bbb-logo {
+  width: 3rem;
+}
+
+/* start working on journey section */
+.journey-section {
+  padding: 4rem 10% 0;
+}
+/* make dates beside the experience tickets */
+.timeline {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.timeline-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 4%;
+  margin-bottom: 4rem;
+}
+
+.timeline-item time {
+  position: relative;
+  right: 8rem;
+
+  width: 25%;
+  text-align: right;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* keep text in normal flow and position logos inside the ticket */
+.timeline-card {
+  position: relative;
+  display: block;
+
+  width: 65%;
+  max-width: 40rem;
+  min-height: 12rem;
+  padding: 1.75rem 4rem 2.25rem;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.kinko-ticket {
+  background-image: url("../img/decorations/kinko ticket.png");
+}
+
+.bbb-ticket {
+  background-image: url("../img/decorations/BBB ticket.png");
+}
+
+.fellows-ticket {
+  background-image: url("../img/decorations/fellows ticket.png");
+}
+
+/* description directly below the heading*/
+.timeline-card h3 {
+  width: 100%;
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.timeline-card p {
+  width: 70%;
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* anchor the logo to the ticket's bottom-right corner. */
+.timeline-card .company-logo {
+  position: absolute;
+  right: 5rem;
+  bottom: 2rem;
+
+  display: block;
+  width: 6rem;
+  max-width: 20%;
+  height: auto;
+  margin: 0;
+}
+
+/* give BBB logo a smaller width */
+.timeline-card .bbb-logo {
+  width: 2.5rem;
+}
+
+/* position the stone path*/
+.journey-timeline {
+  position: relative;
+  left: 2rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding-bottom: 10rem;
+}
+
+.timeline-item .bbb-date {
+  right: 6rem;
+}
+
+/* add hover effect to the journey */
+.timeline-card {
+  transition: transform 0.3s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-6px);
+}
+
+.bbb-ticket {
+  left: 1.5rem;
+}
+
+.stone-path {
+  position: absolute;
+  top: auto;
+  bottom: 2%;
+  left: 26%;
+  height: 100%;
+  width: auto;
+  transform: translateX(-55%);
+  z-index: 0;
+  pointer-events: none;
+  margin-left: -2rem;
+}
+
+.journey-heading {
+  width: 18rem;
+  height: 7.1rem;
+  margin: 0 0 1.5rem;
+  padding: 2rem 1.25rem 0 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 1.5rem;
+  color: #203f23;
+
+  background-image: url("../img/decorations/my journey signboard.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+/* shared sticker styles */
+.journey-sticker {
+  position: absolute;
+  display: block;
+  height: auto;
+  z-index: 2;
+}
+
+/* croissant: top-right of Kinko ticket */
+.croissant-sticker {
+  width: 14%;
+  max-width: 4rem;
+  top: -0.75rem;
+  right: -0.75rem;
+}
+
+/* daisy: above the Fellows ticket */
+.daisy-sticker {
+  width: 12%;
+  max-width: 4rem;
+  top: -2.75rem;
+  right: 6%;
+}
+
+/* books: bottom-right of Fellows ticket */
+.books-sticker {
+  width: 15%;
+  max-width: 5rem;
+  bottom: -1.25rem;
+  right: -1.5rem;
+}
+
+/* small beige flower beside the path */
+.path-petal {
+  width: 2rem;
+  left: -2rem;
+  bottom: -3.5rem;
+}
+
+/* lavender sticker */
+.lavender-sticker {
+  width: 3rem;
+  left: -1.25rem;
+  bottom: -0.75rem;
+}
+
+/* butterfly sticker */
+.fellows-row {
+  position: relative;
+}
+
+.butterfly-sticker {
+  width: 3rem;
+  top: 10%;
+  left: 15%;
+}
+
+/* daisies sticker*/
+.ground-daisies {
+  width: 24%;
+  max-width: 13rem;
+  left: -8%;
+  bottom: 0.5rem;
+}
+
+/* poppies to the right of the stone path */
+.ground-poppies {
+  width: 10%;
+  max-width: 6rem;
+  left: 35%;
+  bottom: 2rem;
+}
+
+/* bench arrangement at the bottom-right */
+.bench-scene {
+  width: 28%;
+  max-width: 20rem;
+  height: 9.5rem;
+  right: -4%;
+  bottom: 2rem;
+}
+
+.bench-scene img {
+  position: absolute;
+  display: block;
+  height: auto;
+  bottom: 0;
+}
+
+.bench-leaves {
+  width: 33%;
+  right: 0;
+}
+
+.bench-stone {
+  width: 20%;
+  left: 10%;
+}
+
+.bench-image {
+  width: 76%;
+  left: 15%;
+}
+
+.bench-flowers {
+  width: 23%;
+  left: 0;
+}
+
+.about-footer {
+  position: relative;
+  margin-top: -2rem;
+}
+
+/* motion section */
+.motion-section {
+  padding: 4rem 10%;
+}
+
+/* video grid */
+.video-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+.video-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 40rem;
+  gap: 0.5rem;
+}
+
+/* fit each video inside its allocated tile */
+.video-tile {
+  display: block;
+  width: 100%;
+  flex: 1 1 0;
+  min-height: 0;
+  background-color: var(--color-video);
+}
+
+/* taller video tiles */
+.tall {
+  flex-grow: 1.5;
+}
+
+/* start working on project section in project page */
+.projects-section {
+  position: relative;
+  z-index: 0;
+  padding: 4rem 10%;
+}
+
+.project-row {
+  display: flex;
+  flex-direction: row;
+  gap: 2%;
+  margin-bottom: 4rem;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: row;
+  width: 84%;
+  flex-shrink: 0;
+  gap: 2%;
+}
+
+.data-list {
+  width: 56%;
+  gap: 3%;
+}
+
+.data-list .project-card {
+  width: 48%;
+}
+
+.project-card {
+  width: 32%;
+  min-height: 25rem;
+  flex-shrink: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  z-index: 2;
+}
+
+.project-image {
+  width: 100%;
+  height: 10rem;
+  background-color: var(--color-placeholder);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.projects-section h2 {
+  text-align: right;
+  font-size: 3rem;
+}
+
+.data-category {
+  align-self: flex-end;
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.product-category {
+  width: 12rem;
+  flex-shrink: 0;
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  transform: rotate(90deg);
+  position: relative;
+  left: 2rem;
+}
+
+.category-label {
+  width: 14%;
+  height: 12rem;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tool-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+
+  width: 100%;
+  max-width: 13.5rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style-type: none;
+}
+
+/* give regular icons equal-sized frames */
+.tool-list li {
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* scale by height*/
+.tool-list img {
+  display: block;
+  width: auto;
+  height: 100%;
+}
+
+.tool-list .sql-tool {
+  width: 4.5rem;
+}
+
+.tool-list .sql-tool img {
+  width: 100%;
+  height: auto;
+}
+
+.tool-list .wide-tool {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.tool-list .wide-tool img {
+  width: 8rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.tool-list .pytorch-tool img {
+  width: 7rem;
+}
+
+.contact-section {
+  padding: 4rem 10%;
+}
+
+.contact-box {
+  width: 100%;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid var(--contact-border);
+  background-color: var(--contact-bg);
+  color: var(--contact-text);
+  position: relative;
+}
+
+.contact-box h2 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+}
+
+.contact-intro {
+  margin: 0 0 1.5rem;
+  line-height: 1.5;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-field label {
+  font-weight: bold;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--contact-border);
+  background-color: var(--contact-white);
+  color: var(--contact-text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+}
+
+.contact-submit {
+  align-self: flex-start;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--contact-text);
+  background-color: var(--contact-text);
+  color: var(--contact-white);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.contact-submit:hover {
+  background-color: var(--contact-hover);
+}
+
+/* shared footer */
+.site-footer {
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background-color: var(--color-paper);
+  color: var(--color-green);
+}
+
+.site-footer h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a {
+  color: var(--color-green);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.site-footer p {
+  margin: 1.25rem 0 0;
+  font-size: 0.875rem;
+}
+
+/* positioning references for the stickers */
+.category-label,
+.project-card,
+.data-row {
+  position: relative;
+}
+
+/* shared sticker styles */
+.project-sticker {
+  position: absolute;
+  display: block;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* white flowers above product design */
+.project-white-flower {
+  width: 55%;
+  top: -5.5rem;
+  left: 25%;
+}
+
+/* pink flowers beside the white flowers */
+.project-pink-flower {
+  width: 45%;
+  top: -4.5rem;
+  left: 55%;
+}
+
+.project-vine-green,
+.project-vine-pink {
+  width: 28%;
+  max-width: 6rem;
+  top: 90%;
+  z-index: -1;
+}
+
+.project-vine-green {
+  right: 20%;
+}
+
+.project-vine-pink {
+  right: -1.5rem;
+}
+
+.project-hanging {
+  width: 14%;
+  max-width: 9rem;
+  top: -4.7rem;
+  left: 58%;
+  user-select: none;
+}
+
+/* keep the vines behind the card surface */
+.project-card-with-vines {
+  z-index: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+}
+
+.project-card-content {
+  height: 100%;
+  min-height: inherit;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper);
+}
+
+.contact-decoration {
+  position: absolute;
+  right: -1.5rem;
+  bottom: -1.5rem;
+  width: 10rem;
+  height: 14rem;
+  pointer-events: none;
+}
+
+.contact-decoration img {
+  position: absolute;
+  display: block;
+  height: auto;
+}
+
+/* yellow flowers behind the postcards */
+.contact-flower {
+  width: 100%;
+  right: -3rem;
+  bottom: 2rem;
+  z-index: 1;
+}
+
+/* postcards in front */
+.contact-postcard {
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  z-index: 2;
+}
