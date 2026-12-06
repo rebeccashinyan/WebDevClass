@@ -1,0 +1,49 @@
+.case-study-page {
+  --case-red: #930500;
+  --case-ink: #2b1e20;
+  --case-line: #ccd9e7;
+  --case-mono: "IBM Plex Mono", monospace;
+
+  background: white;
+  color: var(--case-ink);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.case-study-shell {
+  width: 90%;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.case-study-header {
+  min-height: 64px;
+  padding: 0;
+  border-bottom: 1px solid var(--case-line);
+  font: 13px/18px var(--case-mono);
+  letter-spacing: 0.6px;
+}
+
+.case-study-header ul {
+  gap: 36px;
+}
+
+.case-study-header a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.case-study-header .case-study-brand,
+.case-study-back {
+  color: var(--case-red);
+}
+
+.case-study-main {
+  padding: 40px 0 72px;
+}
+
+.case-study-back {
+  display: inline-block;
+  margin-bottom: 36px;
+  font: 13px/18px var(--case-mono);
+  text-underline-offset: 3px;
+}

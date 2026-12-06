@@ -215,4 +215,19 @@
     min-width: 0;
     margin-right: 12px;
   }
+
+  /* Case study pages */
+  .case-study-header {
+    flex-flow: row wrap;
+    gap: 6px 16px;
+    padding: 12px 0;
+  }
+
+  .case-study-header ul {
+    gap: 14px;
+  }
+
+  .case-study-main {
+    padding: 28px 0 48px;
+  }
 }
