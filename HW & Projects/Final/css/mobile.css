@@ -1,14 +1,5 @@
-/* mobile layout */
 @media (max-width: 768px) {
-  /* reduce section spacing */
-  .about-section,
-  .skills-section,
-  .journey-section,
-  .motion-section,
-  .projects-section {
-    padding: 2.5rem 1.25rem;
-  }
-
+  /* Shared header and Contact page */
   /* stack the header groups */
   header {
     flex-direction: column;
@@ -20,140 +11,35 @@
     gap: 1rem;
   }
 
-  .profile-photo {
-    width: 70%;
-    max-width: 20rem;
-    margin-left: 0;
-  }
-  .floral-wall {
-    display: none;
+  .contact-section {
+    padding: 2.5rem 1.25rem;
   }
 
-  /* place the photo above the introduction */
-  .about-section {
-    flex-direction: column-reverse;
-    gap: 2rem;
+  .contact-box {
+    padding: 1.5rem;
   }
 
-  .about-text {
+  .contact-submit {
     width: 100%;
   }
 
-  .intro-background {
-    top: -1rem;
-    bottom: -1rem;
-    left: -0.5rem;
-    right: -0.5rem;
+  .contact-decoration {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 8rem;
+    height: 12rem;
+    margin: 1.5rem 1rem 0 auto;
   }
 
-  .skill-card {
-    width: 100%;
-    max-width: 22rem;
-    min-height: 25rem;
-    margin: 0 auto;
-    padding: 4.5rem 1.25rem 2rem;
+  .contact-flower {
+    right: -2rem;
   }
 
-  .skill-card h3 {
-    position: absolute;
-    margin: 0;
-    font-size: 1.5rem;
-  }
-
-  /* place the Skills heading above the cards */
-  .skills-section {
-    flex-direction: column;
-    gap: 2rem;
-  }
-
-  .skills-label {
-    width: 100%;
-    height: auto;
-    top: 0;
-    justify-content: flex-start;
-  }
-
-  .skills-label h2 {
-    width: auto;
-    transform: none;
-    text-align: left;
-    font-size: 2rem;
-  }
-
-  .skills-grid {
-    flex-direction: column;
-    width: 100%;
-    gap: 5rem;
-  }
-
-  .bow-sticker {
-    width: 30%;
-    left: -3%;
-  }
-
-  .planner-sticker {
-    width: 62%;
-    right: 0;
-    bottom: -8%;
-  }
-
-  /* place each date above its experience */
-  .timeline {
-    margin: 0;
-    padding: 0;
-    list-style-type: none;
-  }
-
-  .timeline-item {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.75rem;
-  }
-
-  .timeline-card {
-    width: 100%;
-    min-height: 0;
-    padding: 1.5rem 2rem;
-  }
-
-  /* use the full text width */
-  .timeline-card p {
-    width: 100%;
-  }
-
-  /* place the logo below the description */
-  .timeline-card .company-logo {
-    position: static;
-    max-width: 6rem;
-    margin: 1rem 0 0 auto;
-  }
-
-  .timeline-item time {
-    position: static;
-    width: 100%;
-    text-align: left;
-  }
-
-  /* hide the decorative path on small screens */
-  .stone-path {
-    display: none;
-  }
-
-  .journey-timeline {
-    padding-bottom: 0;
-    left: 0;
-  }
-
-  .bbb-ticket {
-    left: 0;
-  }
-
-  .books-sticker {
-    right: -0.5rem;
-  }
-
-  .journey-extra {
-    display: none;
+  /* Projects page */
+  .motion-section,
+  .projects-section {
+    padding: 2.5rem 1.25rem;
   }
 
   /* stack the video columns */
@@ -218,32 +104,114 @@
     font-size: 2rem;
   }
 
-  .contact-section {
-    padding: 2.5rem 1.25rem;
-  }
-
-  .contact-box {
-    padding: 1.5rem;
-  }
-
-  .contact-submit {
-    width: 100%;
-  }
-
   .project-sticker {
     display: none;
   }
 
-  .contact-decoration {
-    position: relative;
-    right: auto;
-    bottom: auto;
-    width: 8rem;
-    height: 12rem;
-    margin: 1.5rem 1rem 0 auto;
+  /* About page */
+  .about-container {
+    width: auto;
+    margin: 0 20px;
   }
 
-  .contact-flower {
-    right: -2rem;
+  .about-nav {
+    flex-flow: row wrap;
+    gap: 6px 16px;
+    padding: 12px 0;
+  }
+
+  .about-nav ul {
+    gap: 14px;
+    padding-right: 0;
+  }
+
+  .about-hero {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+  }
+
+  .about-hero-text,
+  .about-portrait,
+  .about-contact-form {
+    width: 100%;
+  }
+
+  .about-hero-text {
+    padding: 24px 20px;
+  }
+
+  .about-hero h1 {
+    margin-bottom: 24px;
+    font-size: 17vw;
+  }
+
+  .about-bio {
+    margin-left: 0;
+    font-size: 17px;
+    line-height: 26px;
+  }
+
+  .about-portrait {
+    justify-content: center;
+    padding: 24px 20px;
+  }
+
+  .about-portrait img {
+    max-width: 471px;
+  }
+
+  .about-page h2 {
+    font-size: 56px;
+    line-height: 1;
+  }
+
+  .about-skill-cards,
+  .about-journey-layout,
+  .about-contact-layout {
+    flex-direction: column;
+  }
+
+  .about-skill-card {
+    flex: auto;
+    min-height: 180px;
+  }
+
+  .about-journey h2 span {
+    display: inline;
+  }
+
+  .about-experiences {
+    margin-top: 20px;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--about-line);
+    border-left: 0;
+  }
+
+  .about-experience {
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+    padding-right: 0;
+  }
+
+  .about-experience h3 {
+    font-size: 30px;
+    line-height: 1.12;
+  }
+
+  .about-company-logo {
+    flex: none;
+    width: 104px;
+    margin-top: 0;
+  }
+
+  .about-contact-form {
+    margin-top: 0;
+  }
+
+  .about-contact .footer-links a {
+    min-width: 0;
+    margin-right: 12px;
   }
 }

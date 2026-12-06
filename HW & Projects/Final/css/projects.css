@@ -1,0 +1,206 @@
+/* Projects page */
+:root {
+  --color-video: #222;
+  --color-placeholder: #ddd;
+}
+
+/* motion section */
+.motion-section {
+  padding: 4rem 10%;
+}
+
+/* video grid */
+.video-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+.video-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 40rem;
+  gap: 0.5rem;
+}
+
+/* fit each video inside its allocated tile */
+.video-tile {
+  display: block;
+  width: 100%;
+  flex: 1 1 0;
+  min-height: 0;
+  background-color: var(--color-video);
+}
+
+/* taller video tiles */
+.tall {
+  flex-grow: 1.5;
+}
+
+/* start working on project section in project page */
+.projects-section {
+  position: relative;
+  z-index: 0;
+  padding: 4rem 10%;
+}
+
+.project-row {
+  display: flex;
+  flex-direction: row;
+  gap: 2%;
+  margin-bottom: 4rem;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: row;
+  width: 84%;
+  flex-shrink: 0;
+  gap: 2%;
+}
+
+.data-list {
+  width: 56%;
+  gap: 3%;
+}
+
+.data-list .project-card {
+  width: 48%;
+}
+
+.project-card {
+  width: 32%;
+  min-height: 25rem;
+  flex-shrink: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  z-index: 2;
+}
+
+.project-image {
+  width: 100%;
+  height: 10rem;
+  background-color: var(--color-placeholder);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.projects-section h2 {
+  text-align: right;
+  font-size: 3rem;
+}
+
+.data-category {
+  align-self: flex-end;
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.product-category {
+  width: 12rem;
+  flex-shrink: 0;
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  transform: rotate(90deg);
+  position: relative;
+  left: 2rem;
+}
+
+.category-label {
+  width: 14%;
+  height: 12rem;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* positioning references for the stickers */
+.category-label,
+.project-card,
+.data-row {
+  position: relative;
+}
+
+/* shared sticker styles */
+.project-sticker {
+  position: absolute;
+  display: block;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* white flowers above product design */
+.project-white-flower {
+  width: 55%;
+  top: -5.5rem;
+  left: 25%;
+}
+
+/* pink flowers beside the white flowers */
+.project-pink-flower {
+  width: 45%;
+  top: -4.5rem;
+  left: 55%;
+}
+
+.project-vine-green,
+.project-vine-pink {
+  width: 28%;
+  max-width: 6rem;
+  top: 90%;
+  z-index: -1;
+}
+
+.project-vine-green {
+  right: 20%;
+}
+
+.project-vine-pink {
+  right: -1.5rem;
+}
+
+.project-hanging {
+  width: 14%;
+  max-width: 9rem;
+  top: -4.7rem;
+  left: 58%;
+  user-select: none;
+}
+
+/* keep the vines behind the card surface */
+.project-card-with-vines {
+  z-index: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+}
+
+.project-card-content {
+  height: 100%;
+  min-height: inherit;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper);
+}

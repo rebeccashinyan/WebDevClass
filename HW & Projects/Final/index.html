@@ -5,350 +5,177 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Rebecca Wang | Portfolio</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/about.css" />
     <link rel="stylesheet" href="css/mobile.css" />
   </head>
 
-  <body>
-    <header>
-      <div class="logo-area">
-        <h1>Rebecca Wang</h1>
-      </div>
-
-      <nav>
+  <body class="about-page">
+    <header class="about-nav about-container">
+      <a class="about-brand" href="index.html">Rebecca Wang</a>
+      <nav aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">About</a></li>
+          <li><a href="index.html" aria-current="page">About</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-
-      <ul class="social-links">
-        <li>
-          <a href="https://www.linkedin.com/in/rebecca-wang-b7233b307">
-            LinkedIn
-          </a>
-        </li>
-        <li>
-          <a href="mailto:rebeccashinyan@gmail.com">Email</a>
-        </li>
-        <li>
-          <a href="https://github.com/rebeccashinyan">GitHub</a>
-        </li>
-      </ul>
     </header>
 
     <main>
-      <section id="about" class="about-section">
-        <div class="about-text">
-          <div class="intro-background" aria-hidden="true">
-            <img
-              class="floral-wall"
-              src="img/decorations/floral_stone_wall.png"
-              alt=""
-            />
+      <section id="about" class="about-hero about-container" aria-labelledby="about-heading">
+        <div class="about-hero-text">
+          <div class="about-intro">
+            <p class="about-greeting">Hi, I’m Rebecca</p>
+            <h1 id="about-heading">Rebecca<br />Wang</h1>
+            <div class="about-bio">
+              <p>
+                I’m an undergraduate at New York University, majoring in Data
+                Science and minoring in Integrated Design and Media.
+              </p>
+              <p>
+                I’m interested in product design, UI/UX, and creating digital
+                experiences at the intersection of design, technology, and
+                human-centered problem solving.
+              </p>
+            </div>
           </div>
-          <h2>HI, I'M REBECCA</h2>
-          <p>
-            I’m an undergraduate at New York University, majoring in Data
-            Science and minoring in Integrated Design and Media.
-          </p>
-          <p>
-            I’m interested in product design, UI/UX, and creating digital
-            experiences at the intersection of design, technology, and
-            human-centered problem solving.
-          </p>
         </div>
-
-        <div class="profile-photo">
-          <img
-            class="intro-paper"
-            src="img/decorations/intro notes.png"
-            alt=""
-          />
-
-          <img
-            class="portrait-photo"
-            src="img/portrait1.jpg"
-            alt="Portrait of Rebecca Wang"
-          />
+        <div class="about-portrait">
+          <img src="img/portrait1.jpg" alt="Portrait of Rebecca Wang" />
         </div>
       </section>
 
-      <!-- skills section -->
-      <section id="skills" class="skills-section">
-        <div class="skills-label">
-          <h2>Skills</h2>
-        </div>
+      <section id="skills" class="about-skills" aria-labelledby="skills-heading">
+        <div class="about-container">
+          <h2 id="skills-heading">Skills</h2>
+          <div class="about-skill-cards">
+            <article class="about-skill-card about-design">
+              <h3>Design</h3>
+              <ul class="about-skill-icons">
+                <li><img src="img/red-about/adobe-illustrator.png" alt="Adobe Illustrator" /></li>
+                <li><img src="img/red-about/adobe-indesign.png" alt="Adobe InDesign" /></li>
+                <li><img src="img/red-about/figma.png" alt="Figma" /></li>
+              </ul>
+            </article>
 
-        <div class="skills-grid">
-          <article class="skill-card design-card">
-            <h3>Design</h3>
-            <ul class="tool-list">
-              <li>
-                <img
-                  src="img/skills icons/Adobe_Illustrator_icon.webp"
-                  alt="Adobe Illustrator"
-                />
-              </li>
-              <li>
-                <img
-                  src="img/skills icons/Adobe_InDesign_icon.webp"
-                  alt="Adobe InDesign"
-                />
-              </li>
-              <li>
-                <img src="img/skills icons/figma icon.png" alt="Figma" />
-              </li>
-            </ul>
+            <article class="about-skill-card about-build">
+              <h3>Build</h3>
+              <ul class="about-skill-icons">
+                <li><img src="img/red-about/javascript.png" alt="JavaScript" /></li>
+                <li><img src="img/red-about/css.png" alt="CSS" /></li>
+                <li><img src="img/red-about/html.png" alt="HTML" /></li>
+                <li><img src="img/red-about/codex.png" alt="Codex" /></li>
+                <li><img src="img/red-about/cursor.png" alt="Cursor" /></li>
+                <li><img src="img/red-about/claude.png" alt="Claude" /></li>
+              </ul>
+            </article>
 
-            <img
-              class="skill-sticker ink-sticker"
-              src="img/decorations/design skill ink_and_pen.png"
-              alt=""
-            />
-
-            <img
-              class="skill-sticker paint-sticker"
-              src="img/decorations/design skill paint.png"
-              alt=""
-            />
-
-            <img
-              class="skill-sticker planner-sticker"
-              src="img/decorations/design skill planner.png"
-              alt=""
-            />
-
-            <img
-              class="skill-sticker bow-sticker"
-              src="img/decorations/pink_bow.png"
-              alt=""
-            />
-          </article>
-
-          <article class="skill-card build-card">
-            <h3>Build</h3>
-            <ul class="tool-list">
-              <li>
-                <img
-                  src="img/skills icons/javascript icon.png"
-                  alt="JavaScript"
-                />
-              </li>
-              <li>
-                <img src="img/skills icons/CSS_icon.png" alt="CSS" />
-              </li>
-              <li>
-                <img src="img/skills icons/HTML_icon.png" alt="HTML" />
-              </li>
-              <li>
-                <img src="img/skills icons/codex icon.webp" alt="Codex" />
-              </li>
-              <li>
-                <img src="img/skills icons/cursor icon.png" alt="Cursor" />
-              </li>
-              <li>
-                <img src="img/skills icons/claude icon.webp" alt="Claude" />
-              </li>
-            </ul>
-
-            <img
-              class="github-widget"
-              src="img/skills icons/github wedgit.png"
-              alt="GitHub contribution activity"
-            />
-          </article>
-
-          <article class="skill-card analyze-card">
-            <h3>Analyze</h3>
-            <ul class="tool-list">
-              <li>
-                <img src="img/skills icons/python icon.webp" alt="Python" />
-              </li>
-              <li class="sql-tool">
-                <img src="img/skills icons/SQL icon.png" alt="SQL" />
-              </li>
-              <li class="wide-tool">
-                <img src="img/skills icons/Pandas_icon.webp" alt="pandas" />
-              </li>
-              <li class="wide-tool pytorch-tool">
-                <img src="img/skills icons/Pytorch_icon.png" alt="PyTorch" />
-              </li>
-            </ul>
-
-            <img
-              class="skill-sticker stats1-sticker"
-              src="img/decorations/analyze skill stats1.png"
-              alt=""
-            />
-
-            <img
-              class="skill-sticker stats2-sticker"
-              src="img/decorations/analyze skill stats2.png"
-              alt=""
-            />
-
-            <img
-              class="skill-sticker magnifier-sticker"
-              src="img/decorations/analyze skill magnifier.png"
-              alt=""
-            />
-          </article>
+            <article class="about-skill-card about-analyze">
+              <h3>Analyze</h3>
+              <ul class="about-skill-icons">
+                <li><img src="img/red-about/python.png" alt="Python" /></li>
+                <li><img src="img/red-about/sql.png" alt="SQL" /></li>
+                <li><img src="img/red-about/pandas.png" alt="pandas" /></li>
+                <li><img src="img/red-about/pytorch.png" alt="PyTorch" /></li>
+              </ul>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="journey" class="journey-section">
-        <h2 class="journey-heading">MY JOURNEY</h2>
-        <div class="journey-timeline">
-          <img
-            class="stone-path"
-            src="img/decorations/stone path.png"
-            alt="Stone path along the journey timeline"
-          />
-
-          <ol class="timeline">
-            <li class="timeline-item">
-              <time datetime="datetime1">Jun. 2026 - Jul. 2026</time>
-
-              <article class="timeline-card kinko-ticket">
-                <h3>Marketing & Business Development Intern</h3>
+      <section id="journey" class="about-journey about-container" aria-labelledby="journey-heading">
+        <div class="about-journey-layout">
+          <h2 id="journey-heading">My <span>Journey</span></h2>
+          <ol class="about-experiences">
+            <li class="about-experience">
+              <div class="about-experience-copy">
+                <p class="about-dates">
+                  <time datetime="2026-06">Jun. 2026</time> -
+                  <time datetime="2026-07">Jul. 2026</time>
+                </p>
+                <h3>Marketing &amp; Business Development Intern</h3>
                 <p>
                   Worked across quoting, client meetings and factory visits at a
                   mid-sized optical manufacturer, and proposed an emotion-aware
                   thermal imaging concept to bring the company’s optical
                   technology to end users.
                 </p>
-
-                <img
-                  class="company-logo"
-                  src="img/company logo/kinko logo.png"
-                  alt="Kinko logo"
-                />
-
-                <img
-                  class="journey-sticker croissant-sticker"
-                  src="img/decorations/croissant.png"
-                  alt=""
-                />
-
-                <img
-                  class="journey-sticker journey-extra path-petal"
-                  src="img/decorations/flower5.png"
-                  alt=""
-                />
-              </article>
+              </div>
+              <div class="about-company-logo">
+                <img src="img/company logo/kinko logo.png" alt="Kinko" />
+              </div>
             </li>
-
-            <li class="timeline-item">
-              <time datetime="datetime2" class="bbb-date">
-                Oct. 2025 - Feb. 2026
-              </time>
-              <article class="timeline-card bbb-ticket">
+            <li class="about-experience">
+              <div class="about-experience-copy">
+                <p class="about-dates">
+                  <time datetime="2025-10">Oct. 2025</time> -
+                  <time datetime="2026-02">Feb. 2026</time>
+                </p>
                 <h3>Dispute Resolution Analyst Intern</h3>
                 <p>
                   Resolved 1,630+ consumer-business disputes from intake to
                   closure, analyzing complaints and evidence to understand user
                   pain points and working with both sides to reach agreements.
                 </p>
-                <img
-                  class="company-logo bbb-logo"
-                  src="img/company logo/BBB logo.webp"
-                  alt="Better Business Bureau logo"
-                />
-
-                <img
-                  class="journey-sticker journey-extra lavender-sticker"
-                  src="img/decorations/lavender.png"
-                  alt=""
-                />
-              </article>
+              </div>
+              <div class="about-company-logo about-bbb">
+                <img src="img/red-about/bbb.png" alt="Better Business Bureau" />
+              </div>
             </li>
-
-            <li class="timeline-item fellows-row">
-              <time datetime="datetime3">May 2025 - Jul. 2025</time>
-
-              <article class="timeline-card fellows-ticket">
-                <h3>Product & Marketing Research Intern</h3>
+            <li class="about-experience">
+              <div class="about-experience-copy">
+                <p class="about-dates">
+                  <time datetime="2025-05">May 2025</time> -
+                  <time datetime="2025-07">Jul. 2025</time>
+                </p>
+                <h3>Product &amp; Marketing Research Intern</h3>
                 <p>
                   Ran competitor and demand research to shape go-to-market
                   strategy for an ice cream brand and an in-house sports brand,
                   and coordinated launch campaigns for COS and Deviate 101 with
                   vendors and stakeholders.
                 </p>
-
-                <img
-                  class="company-logo"
-                  src="img/company logo/&amp;Fellows logo.png"
-                  alt="&amp;Fellows logo"
-                />
-
-                <img
-                  class="journey-sticker daisy-sticker"
-                  src="img/decorations/white_daisy.png"
-                  alt=""
-                />
-
-                <img
-                  class="journey-sticker books-sticker"
-                  src="img/decorations/books.png"
-                  alt=""
-                />
-              </article>
-
-              <img
-                class="journey-sticker journey-extra butterfly-sticker"
-                src="img/decorations/butterfly.png"
-                alt=""
-              />
+              </div>
+              <div class="about-company-logo about-fellows">
+                <img src="img/company logo/&amp;Fellows logo.png" alt="&amp;Fellows" />
+              </div>
             </li>
           </ol>
-          <!-- flowers sticker -->
-          <img
-            class="journey-sticker journey-extra ground-daisies"
-            src="img/decorations/flower7png.png"
-            alt=""
-          />
-
-          <img
-            class="journey-sticker journey-extra ground-poppies"
-            src="img/decorations/flower8.png"
-            alt=""
-          />
-
-          <!-- bench sticker -->
-          <div
-            class="journey-sticker journey-extra bench-scene"
-            aria-hidden="true"
-          >
-            <img class="bench-leaves" src="img/decorations/leaf1.png" alt="" />
-            <img class="bench-stone" src="img/decorations/stone.png" alt="" />
-            <img class="bench-image" src="img/decorations/bench 1.png" alt="" />
-            <img
-              class="bench-flowers"
-              src="img/decorations/flower7.png"
-              alt=""
-            />
-          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer about-footer">
-      <h2>Let's Connect</h2>
-
-      <ul class="footer-links">
-        <li>
-          <a href="https://github.com/rebeccashinyan">GitHub</a>
-        </li>
-        <li>
-          <a href="https://www.linkedin.com/in/rebecca-wang-b7233b307">
-            LinkedIn
-          </a>
-        </li>
-        <li>
-          <a href="mailto:rebeccashinyan@gmail.com">Email</a>
-        </li>
-      </ul>
+    <footer id="contact" class="about-contact" aria-labelledby="contact-heading">
+      <div class="about-container">
+        <div class="about-contact-layout">
+          <div class="about-contact-copy">
+            <h2 id="contact-heading">Let’s Connect</h2>
+            <h3>Get in Touch</h3>
+            <p>Have a project in mind or just want to say hello? Leave me a message.</p>
+            <ul class="footer-links">
+              <li><a href="https://github.com/rebeccashinyan">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/rebecca-wang-b7233b307">LinkedIn</a></li>
+              <li><a href="mailto:rebeccashinyan@gmail.com">Email</a></li>
+            </ul>
+          </div>
+          <form class="about-contact-form" action="https://formspree.io/f/mvkkwkgj" method="POST">
+            <div class="about-field">
+              <label for="about-name">Name</label>
+              <input id="about-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="about-field">
+              <label for="about-email">Email</label>
+              <input id="about-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="about-field about-message">
+              <label for="about-message">Message</label>
+              <textarea id="about-message" name="message" rows="2" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+        <p class="about-signature">Rebecca Wang</p>
+      </div>
     </footer>
   </body>
 </html>
