@@ -51,7 +51,8 @@
 /* shared overview facts */
 @media (min-width: 769px) {
   .case-study--goal-mountain .case-study-facts,
-  .case-study--sakura-matcha .case-study-facts {
+  .case-study--sakura-matcha .case-study-facts,
+  .case-study--behind-the-trend .case-study-facts {
     max-width: 814px;
     margin: var(--facts-top, 32px) auto 0;
     padding: 0;
@@ -60,7 +61,8 @@
   }
 
   .case-study--goal-mountain .case-study-facts li,
-  .case-study--sakura-matcha .case-study-facts li {
+  .case-study--sakura-matcha .case-study-facts li,
+  .case-study--behind-the-trend .case-study-facts li {
     display: grid;
     grid-template-columns: 154px 1fr;
     gap: 24px;
@@ -71,7 +73,8 @@
   }
 
   .case-study--goal-mountain .case-study-facts strong,
-  .case-study--sakura-matcha .case-study-facts strong {
+  .case-study--sakura-matcha .case-study-facts strong,
+  .case-study--behind-the-trend .case-study-facts strong {
     color: var(--facts-label);
     font: 13px/1.6 var(--case-mono);
   }

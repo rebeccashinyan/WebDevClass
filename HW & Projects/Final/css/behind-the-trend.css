@@ -1,0 +1,176 @@
+/* behind the trend desktop */
+@media (min-width: 769px) {
+  .case-study--behind-the-trend {
+    --trend-paper: #fcfaf5;
+    --trend-artwork: #f5f1e1;
+    --trend-heading: #211d18;
+    --trend-ink: #28241e;
+    --trend-serif: "Instrument Serif", Georgia, serif;
+    --facts-line: #d8d0be;
+    --facts-label: #635947;
+    --facts-top: 28px;
+  }
+
+  .case-study--behind-the-trend .case-study-main {
+    width: 100%;
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .case-study--behind-the-trend #project-overview ~ section {
+    width: 90%;
+    max-width: 1152px;
+    margin: 0 auto;
+  }
+
+  /* cover */
+  .case-study--behind-the-trend .case-study-intro {
+    display: grid;
+    grid-template-columns: 25% minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr;
+    column-gap: 50px;
+    padding: 38px max(5%, calc((100% - 1152px) / 2)) 52px;
+    background: var(--trend-paper);
+    color: var(--trend-ink);
+  }
+
+  .case-study--behind-the-trend .case-study-intro::before {
+    content: "";
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin-bottom: 27px;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--behind-the-trend .case-study-intro > p,
+  .case-study--behind-the-trend .case-study-intro h1 {
+    grid-column: 1;
+  }
+
+  .case-study--behind-the-trend .case-study-intro > p {
+    max-width: 266px;
+    margin: 0;
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .case-study--behind-the-trend .case-study-intro > p:first-child {
+    grid-row: 2;
+    margin-bottom: 14px;
+    color: var(--facts-label);
+    font: 13px/18px var(--case-mono);
+    letter-spacing: 0.5px;
+  }
+
+  .case-study--behind-the-trend .case-study-intro h1 {
+    grid-row: 3;
+    max-width: 280px;
+    margin: 0 0 24px;
+    color: var(--trend-heading);
+    font: 400 clamp(49px, 5.86vw, 75px) / 0.947 var(--trend-serif);
+    letter-spacing: -2.2px;
+  }
+
+  .case-study--behind-the-trend .case-study-intro > p:nth-of-type(2) {
+    grid-row: 4;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+
+  .case-study--behind-the-trend .case-study-intro > p:last-of-type {
+    grid-row: 5;
+  }
+
+  .case-study--behind-the-trend .case-study-hero-images {
+    display: flex;
+    grid-column: 2;
+    grid-row: 2 / 6;
+    align-self: start;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 5.35%;
+    width: 100%;
+    aspect-ratio: 814 / 430;
+    background: var(--trend-artwork);
+  }
+
+  .case-study--behind-the-trend .case-study-hero-images img {
+    width: 18.55%;
+    height: auto;
+    aspect-ratio: 151 / 330;
+    margin-top: 6.51%;
+    object-fit: cover;
+  }
+
+  .case-study--behind-the-trend .case-study-hero-images img:nth-child(2) {
+    margin-top: 4.3%;
+  }
+
+  /* project overview */
+  .case-study--behind-the-trend #project-overview {
+    padding: 38px 5% 64px;
+    color: var(--trend-ink);
+  }
+
+  .case-study--behind-the-trend #project-overview h2 {
+    max-width: 1152px;
+    margin: 0 auto 34px;
+    padding-top: 27px;
+    border-top: 1px solid var(--facts-line);
+    color: var(--trend-heading);
+    font: 400 clamp(42px, 4.45vw, 57px) / 1.09 var(--trend-serif);
+    text-align: center;
+  }
+
+  .case-study--behind-the-trend .case-study-chapter-number {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--facts-label);
+    font: 13px/18px var(--case-mono);
+  }
+
+  .case-study--behind-the-trend #project-overview > p {
+    max-width: 814px;
+    margin: 0 auto;
+    padding-right: 30px;
+    color: #1e1e1e;
+    font-size: 17px;
+    line-height: 25px;
+  }
+
+  .case-study--behind-the-trend #project-overview > p + p {
+    margin-top: 18px;
+  }
+
+  .case-study--behind-the-trend #project-overview > figure {
+    max-width: 1080px;
+    margin: 87px auto 0;
+  }
+
+  .case-study--behind-the-trend #project-overview video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--facts-line);
+    background: #7d786f;
+  }
+
+  .case-study--behind-the-trend #project-overview figcaption {
+    margin-top: 16px;
+    color: var(--facts-label);
+    font: 13px/24px var(--case-mono);
+    text-align: center;
+  }
+}
+
+@media (min-width: 1050px) {
+  .case-study--behind-the-trend .case-study-intro::after {
+    content: "";
+    grid-column: 1;
+    grid-row: 2 / 6;
+    justify-self: end;
+    width: 1px;
+    background: var(--facts-line);
+  }
+}
