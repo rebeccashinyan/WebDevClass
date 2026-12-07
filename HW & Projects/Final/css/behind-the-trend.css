@@ -3,6 +3,7 @@
   .case-study--behind-the-trend {
     --trend-paper: #fcfaf5;
     --trend-artwork: #f5f1e1;
+    --trend-chapter-tint: #f8f5ec;
     --trend-heading: #211d18;
     --trend-ink: #28241e;
     --trend-serif: "Instrument Serif", Georgia, serif;
@@ -14,13 +15,7 @@
   .case-study--behind-the-trend .case-study-main {
     width: 100%;
     max-width: none;
-    padding-top: 0;
-  }
-
-  .case-study--behind-the-trend #testing-iteration ~ section {
-    width: 90%;
-    max-width: 1152px;
-    margin: 0 auto;
+    padding: 0;
   }
 
   /* cover */
@@ -107,18 +102,12 @@
   }
 
   /* chapter layout */
-  .case-study--behind-the-trend #project-overview,
-  .case-study--behind-the-trend #research-discovery,
-  .case-study--behind-the-trend #ideation-design-strategy,
-  .case-study--behind-the-trend #testing-iteration {
+  .case-study--behind-the-trend article > section {
     padding: 38px 5% 64px;
     color: var(--trend-ink);
   }
 
-  .case-study--behind-the-trend #project-overview > h2,
-  .case-study--behind-the-trend #research-discovery > h2,
-  .case-study--behind-the-trend #ideation-design-strategy > h2,
-  .case-study--behind-the-trend #testing-iteration > h2 {
+  .case-study--behind-the-trend article > section > h2 {
     max-width: 1152px;
     margin: 0 auto 34px;
     padding-top: 27px;
@@ -135,14 +124,13 @@
     font: 13px/18px var(--case-mono);
   }
 
-  .case-study--behind-the-trend #project-overview > p,
-  .case-study--behind-the-trend #research-discovery > p,
-  .case-study--behind-the-trend #ideation-design-strategy > p,
-  .case-study--behind-the-trend #testing-iteration > p {
+  .case-study--behind-the-trend article > section > p {
     max-width: 814px;
     margin: 0 auto;
+    padding-right: 14px;
     color: #1e1e1e;
     font-size: 17px;
+    line-height: 28px;
   }
 
   .case-study--behind-the-trend #project-overview figcaption,
@@ -182,18 +170,13 @@
     color: var(--facts-label);
   }
 
-  /* research & discovery */
   .case-study--behind-the-trend #research-discovery,
-  .case-study--behind-the-trend #testing-iteration {
-    background: #f8f5ec;
+  .case-study--behind-the-trend #testing-iteration,
+  .case-study--behind-the-trend #reflection-next-steps {
+    background: var(--trend-chapter-tint);
   }
 
-  .case-study--behind-the-trend #research-discovery > p,
-  .case-study--behind-the-trend #ideation-design-strategy > p,
-  .case-study--behind-the-trend #testing-iteration > p {
-    padding-right: 14px;
-    line-height: 28px;
-  }
+  /* research & discovery */
 
   .case-study--behind-the-trend .trend-research-question,
   .case-study--behind-the-trend .trend-research-figures,
@@ -325,6 +308,206 @@
 
   .case-study--behind-the-trend #testing-iteration figcaption span {
     display: block;
+  }
+
+  /* final design and prototype flow */
+  .case-study--behind-the-trend #final-design h3 {
+    margin: 0;
+    color: #1e1e1e;
+    font: 400 32px/37px var(--trend-serif);
+  }
+
+  .case-study--behind-the-trend #final-design > h3 {
+    max-width: 814px;
+    margin: 0 auto 26px;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow,
+  .case-study--behind-the-trend .trend-prototype-step > .case-study-screens {
+    padding: clamp(24px, 4.4vw, 56px);
+    border: 1px solid var(--facts-line);
+    background: var(--trend-paper);
+  }
+
+  .case-study--behind-the-trend #final-design figure {
+    margin: 0;
+  }
+
+  .case-study--behind-the-trend #final-design figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--facts-line);
+    background: white;
+  }
+
+  .case-study--behind-the-trend #final-design figcaption {
+    margin-top: 16px;
+    color: var(--facts-label);
+    font: 13px/24px var(--case-mono);
+    text-align: center;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 164fr) minmax(0, 104fr)) minmax(0, 164fr);
+    align-items: center;
+    max-width: 1080px;
+    margin: 37px auto 0;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow > .case-study-screens {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .case-study--behind-the-trend #final-design .case-study-prototype-flow figcaption {
+    margin-top: 12px;
+    font-size: clamp(10px, 0.94vw, 12px);
+    line-height: 22.4px;
+    letter-spacing: -0.14px;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow > p {
+    justify-self: center;
+    width: calc(100% - 12px);
+    max-width: 88px;
+    margin: 0;
+    color: #666;
+    font: clamp(10px, 0.94vw, 12px)/1.49 var(--case-mono);
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow > p::after {
+    display: block;
+    width: min(64px, 100%);
+    aspect-ratio: 4 / 1;
+    margin: 8px auto 0;
+    background: url("../img/case-studies/behind-the-trend/flow-arrow.svg") center / contain no-repeat;
+    content: "";
+  }
+
+  /* detailed prototype screens */
+  .case-study--behind-the-trend .trend-prototype-step {
+    max-width: 1080px;
+    margin: 34px auto 0;
+    padding-top: 34px;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--behind-the-trend .trend-prototype-step > .case-study-screens {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    gap: 32px;
+    margin-top: 40px;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-step figure {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-step > p {
+    max-width: 800px;
+    margin: 40px 0 0;
+    color: #1e1e1e;
+    font-size: 17px;
+    line-height: 28px;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-discussion {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    column-gap: 64px;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-discussion > h3 {
+    grid-column: 1 / -1;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-discussion > .case-study-screens {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* reflection and case study footer */
+  .case-study--behind-the-trend .case-study-prototype-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    max-width: 814px;
+    margin: 14px auto 0;
+    padding: 24px 32px;
+    border: 1px solid var(--facts-line);
+    background: var(--trend-paper);
+  }
+
+  .case-study--behind-the-trend .trend-prototype-copy {
+    position: relative;
+    padding-left: 34px;
+  }
+
+  .case-study--behind-the-trend .trend-prototype-copy::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 26px;
+    background: url("../img/case-studies/behind-the-trend/figma-icon.svg") center / contain no-repeat;
+    content: "";
+  }
+
+  .case-study--behind-the-trend .trend-prototype-copy h3 {
+    margin: 0;
+    font: 400 34px/38px var(--trend-serif);
+  }
+
+  .case-study--behind-the-trend .trend-prototype-copy p {
+    margin: 0;
+    color: var(--facts-label);
+    font: 13px/24px var(--case-mono);
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-link a {
+    flex-shrink: 0;
+    padding: 12px 22px;
+    border: 1px solid #302a21;
+    background: #302a21;
+    color: var(--trend-paper);
+    font: 13px/24px var(--case-mono);
+    text-decoration: none;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-link a:hover,
+  .case-study--behind-the-trend .case-study-prototype-link a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .case-study--behind-the-trend footer.case-study-shell {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: none;
+    padding: 35px max(5%, calc((100% - 1152px) / 2)) 47px;
+    background: var(--trend-chapter-tint);
+  }
+
+  .case-study--behind-the-trend footer.case-study-shell::before {
+    width: 100%;
+    border-top: 1px solid var(--facts-line);
+    content: "";
+  }
+
+  .case-study--behind-the-trend .case-study-back {
+    margin: 0;
+    letter-spacing: 0.5px;
   }
 }
 
