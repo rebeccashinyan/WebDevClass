@@ -62,3 +62,38 @@
     border-bottom: 0;
   }
 }
+
+/* reading progress */
+.case-study-reading-progress {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  .case-study-reading-progress.is-ready {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .case-study-reading-track {
+    flex: 1;
+    height: 4px;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--facts-line, var(--case-line));
+  }
+
+  .case-study-reading-fill {
+    height: 100%;
+    background: var(--case-red);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .case-study-reading-percent {
+    width: 4ch;
+    text-align: right;
+  }
+}

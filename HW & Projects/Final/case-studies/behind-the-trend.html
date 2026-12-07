@@ -57,6 +57,19 @@
         </div>
 
         <nav class="case-study-chapter-nav" aria-label="Case study chapters">
+          <div class="case-study-reading-progress">
+            <div
+              class="case-study-reading-track"
+              role="progressbar"
+              aria-label="Reading progress"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div class="case-study-reading-fill"></div>
+            </div>
+            <span class="case-study-reading-percent" aria-hidden="true">0%</span>
+          </div>
           <a href="#project-overview" data-spy-link="project-overview">01 Overview</a>
           <a href="#research-discovery" data-spy-link="research-discovery">02 Research</a>
           <a href="#ideation-design-strategy" data-spy-link="ideation-design-strategy">03 Ideation</a>
@@ -515,6 +528,6 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
-    <script src="../js/case-study-scroll-spy.js"></script>
+    <script src="../js/case-study-nav.js"></script>
   </body>
 </html>
