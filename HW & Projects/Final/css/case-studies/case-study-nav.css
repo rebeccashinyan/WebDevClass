@@ -36,22 +36,27 @@
 
 /* left chapter navigation on wide screens */
 @media (min-width: 1200px) {
-  .case-study--behind-the-trend .case-study-main > article {
+  .case-study--with-chapter-nav .case-study-main > article {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr);
   }
 
-  .case-study--behind-the-trend .case-study-intro {
+  .case-study--with-chapter-nav .case-study-intro {
     grid-column: 1 / -1;
   }
 
-  .case-study--behind-the-trend .case-study-main > article > section {
+  .case-study--with-chapter-nav .case-study-main > article > section {
     grid-column: 2;
   }
 
-  .case-study--behind-the-trend .case-study-chapter-nav {
+  /* let a single chapter reach the scroll spy trigger */
+  .case-study--with-chapter-nav .case-study-main > article > section:only-of-type {
+    min-height: 50vh;
+  }
+
+  .case-study--with-chapter-nav .case-study-chapter-nav {
     grid-column: 1;
-    grid-row: 2 / span 6;
+    grid-row: 2 / span var(--case-study-chapter-count);
     align-self: start;
     top: 24px;
     flex-direction: column;
