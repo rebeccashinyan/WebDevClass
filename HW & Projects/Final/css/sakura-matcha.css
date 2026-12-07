@@ -1,0 +1,205 @@
+/* sakura matcha desktop */
+@media (min-width: 769px) {
+  .case-study--sakura-matcha {
+    --sakura-dark: #1f1814;
+    --sakura-paper: #f7efe8;
+    --sakura-ink: #3f2923;
+    --sakura-rule: #d7c4b3;
+    --sakura-serif: "Instrument Serif", Georgia, serif;
+    --sakura-reading-width: 814px;
+    --facts-line: #766052;
+    --facts-label: #e9c8b6;
+    --facts-top: 28px;
+  }
+
+  .case-study--sakura-matcha .case-study-main {
+    width: 100%;
+    max-width: none;
+    padding-top: 0;
+  }
+
+  /* keep the later chapters at their original width */
+  .case-study--sakura-matcha #problem ~ section {
+    width: 90%;
+    max-width: 1152px;
+    margin: 0 auto;
+  }
+
+  .case-study--sakura-matcha .case-study-intro {
+    display: grid;
+    grid-template-columns: 25% minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 50px;
+    padding: 38px max(5%, calc((100% - 1152px) / 2)) 52px;
+    background: var(--sakura-paper);
+    color: var(--sakura-ink);
+  }
+
+  .case-study--sakura-matcha .case-study-intro::before {
+    content: "";
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin-bottom: 27px;
+    border-top: 1px solid var(--sakura-rule);
+  }
+
+  .case-study--sakura-matcha .case-study-intro > p:first-child {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 266px;
+    margin: 0 0 14px;
+    color: #745547;
+    font: 13px/18px var(--case-mono);
+    letter-spacing: 0.5px;
+  }
+
+  .case-study--sakura-matcha .case-study-intro h1 {
+    grid-column: 1;
+    grid-row: 3;
+    max-width: 240px;
+    margin: 0 0 22px;
+    font: 400 clamp(54px, 6.1vw, 78px) / 0.94 var(--sakura-serif);
+    letter-spacing: -2.2px;
+  }
+
+  .case-study--sakura-matcha .case-study-intro > p:last-of-type {
+    grid-column: 1;
+    grid-row: 4;
+    max-width: 266px;
+    margin: 0;
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .case-study--sakura-matcha .case-study-hero-images {
+    position: relative;
+    grid-column: 2;
+    grid-row: 2 / 5;
+    align-self: start;
+    width: 100%;
+    aspect-ratio: 814 / 430;
+    background: var(--sakura-dark)
+      url("../img/case-studies/sakura-matcha/hero-backdrop.png")
+      center / cover no-repeat;
+  }
+
+  .case-study--sakura-matcha .case-study-hero-images img {
+    position: absolute;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* homepage, chat, and filtered results */
+  .case-study--sakura-matcha .case-study-hero-images img:nth-child(1) {
+    top: 6.3%;
+    left: 12.8%;
+    width: 27.5%;
+    height: 86.3%;
+  }
+
+  .case-study--sakura-matcha .case-study-hero-images img:nth-child(2) {
+    top: 16.3%;
+    left: 49.1%;
+    width: 36.2%;
+    height: 34.7%;
+  }
+
+  .case-study--sakura-matcha .case-study-hero-images img:nth-child(3) {
+    top: 53.3%;
+    left: 52.7%;
+    width: 36.2%;
+    height: 37.7%;
+  }
+
+  /* shared chapter layout */
+  .case-study--sakura-matcha .case-study-chapter {
+    padding: 38px 5% 64px;
+    color: #fcf3eb;
+  }
+
+  .case-study--sakura-matcha .case-study-chapter > h2 {
+    max-width: 1152px;
+    margin: 0 auto 34px;
+    padding-top: 27px;
+    border-top: 1px solid var(--facts-line);
+    font: 400 clamp(42px, 4.45vw, 57px) / 1.09 var(--sakura-serif);
+    text-align: center;
+  }
+
+  .case-study--sakura-matcha .case-study-chapter-number {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--facts-label);
+    font: 13px/18px var(--case-mono);
+  }
+
+  .case-study--sakura-matcha .case-study-chapter > p {
+    max-width: var(--sakura-reading-width);
+    margin: 0 auto;
+    color: white;
+    font-size: 17px;
+  }
+
+  .case-study--sakura-matcha #overview {
+    background: var(--sakura-dark);
+  }
+
+  .case-study--sakura-matcha #overview > p {
+    padding-right: 30px;
+    line-height: 25px;
+  }
+
+  /* the three problems */
+  .case-study--sakura-matcha #problem {
+    background: #292019;
+  }
+
+  .case-study--sakura-matcha #problem > p {
+    line-height: 28px;
+  }
+
+  .case-study--sakura-matcha #problem > ol {
+    max-width: var(--sakura-reading-width);
+    margin: 40px auto 0;
+    padding: 0 14px 0 0;
+    color: white;
+    list-style-position: inside;
+  }
+
+  .case-study--sakura-matcha #problem > ol > li {
+    font: 400 32px/37px var(--sakura-serif);
+  }
+
+  .case-study--sakura-matcha #problem > ol > li + li {
+    margin-top: 12px;
+    padding-top: 22px;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--sakura-matcha #problem h3 {
+    display: inline;
+    font: inherit;
+  }
+
+  .case-study--sakura-matcha #problem ul {
+    margin: 12px 0 0;
+    padding-left: 30px;
+    font: 17px/28px "Inter", Arial, sans-serif;
+    list-style: disc outside;
+  }
+
+  .case-study--sakura-matcha #problem ul li + li {
+    margin-top: 4px;
+  }
+}
+
+@media (min-width: 1050px) {
+  .case-study--sakura-matcha .case-study-intro::after {
+    content: "";
+    grid-column: 1;
+    grid-row: 2 / 5;
+    justify-self: end;
+    width: 1px;
+    background: var(--sakura-rule);
+  }
+}
