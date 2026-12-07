@@ -22,10 +22,14 @@
     </header>
 
     <main>
-      <section id="about" class="about-hero about-container" aria-labelledby="about-heading">
+      <section
+        id="about"
+        class="about-hero about-container"
+        aria-labelledby="about-heading"
+      >
         <div class="about-hero-text">
           <div class="about-intro">
-            <p class="about-greeting">Hi, I’m Rebecca</p>
+            <p class="about-greeting">Hi, I’m</p>
             <h1 id="about-heading">Rebecca<br />Wang</h1>
             <div class="about-bio">
               <p>
@@ -45,15 +49,29 @@
         </div>
       </section>
 
-      <section id="skills" class="about-skills" aria-labelledby="skills-heading">
+      <section
+        id="skills"
+        class="about-skills"
+        aria-labelledby="skills-heading"
+      >
         <div class="about-container">
           <h2 id="skills-heading">Skills</h2>
           <div class="about-skill-cards">
             <article class="about-skill-card about-design">
               <h3>Design</h3>
               <ul class="about-skill-icons">
-                <li><img src="img/red-about/adobe-illustrator.png" alt="Adobe Illustrator" /></li>
-                <li><img src="img/red-about/adobe-indesign.png" alt="Adobe InDesign" /></li>
+                <li>
+                  <img
+                    src="img/red-about/adobe-illustrator.png"
+                    alt="Adobe Illustrator"
+                  />
+                </li>
+                <li>
+                  <img
+                    src="img/red-about/adobe-indesign.png"
+                    alt="Adobe InDesign"
+                  />
+                </li>
                 <li><img src="img/red-about/figma.png" alt="Figma" /></li>
               </ul>
             </article>
@@ -61,7 +79,9 @@
             <article class="about-skill-card about-build">
               <h3>Build</h3>
               <ul class="about-skill-icons">
-                <li><img src="img/red-about/javascript.png" alt="JavaScript" /></li>
+                <li>
+                  <img src="img/red-about/javascript.png" alt="JavaScript" />
+                </li>
                 <li><img src="img/red-about/css.png" alt="CSS" /></li>
                 <li><img src="img/red-about/html.png" alt="HTML" /></li>
                 <li><img src="img/red-about/codex.png" alt="Codex" /></li>
@@ -83,7 +103,11 @@
         </div>
       </section>
 
-      <section id="journey" class="about-journey about-container" aria-labelledby="journey-heading">
+      <section
+        id="journey"
+        class="about-journey about-container"
+        aria-labelledby="journey-heading"
+      >
         <div class="about-journey-layout">
           <h2 id="journey-heading">My <span>Journey</span></h2>
           <ol class="about-experiences">
@@ -137,7 +161,10 @@
                 </p>
               </div>
               <div class="about-company-logo about-fellows">
-                <img src="img/company logo/&amp;Fellows logo.png" alt="&amp;Fellows" />
+                <img
+                  src="img/company logo/&amp;Fellows logo.png"
+                  alt="&amp;Fellows"
+                />
               </div>
             </li>
           </ol>
@@ -145,30 +172,62 @@
       </section>
     </main>
 
-    <footer id="contact" class="about-contact" aria-labelledby="contact-heading">
+    <footer
+      id="contact"
+      class="about-contact"
+      aria-labelledby="contact-heading"
+    >
       <div class="about-container">
         <div class="about-contact-layout">
           <div class="about-contact-copy">
             <h2 id="contact-heading">Let’s Connect</h2>
-            <p>Have a project in mind or just want to say hello? Leave me a message.</p>
+            <p>
+              Have a project in mind or just want to say hello? Leave me a
+              message.
+            </p>
             <ul class="footer-links">
               <li><a href="https://github.com/rebeccashinyan">GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/rebecca-wang-b7233b307">LinkedIn</a></li>
+              <li>
+                <a href="https://www.linkedin.com/in/rebecca-wang-b7233b307"
+                  >LinkedIn</a
+                >
+              </li>
               <li><a href="mailto:rebeccashinyan@gmail.com">Email</a></li>
             </ul>
           </div>
-          <form class="about-contact-form" action="https://formspree.io/f/mvkkwkgj" method="POST">
+          <form
+            class="about-contact-form"
+            action="https://formspree.io/f/mvkkwkgj"
+            method="POST"
+          >
             <div class="about-field">
               <label for="about-name">Name</label>
-              <input id="about-name" name="name" type="text" autocomplete="name" required />
+              <input
+                id="about-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
             </div>
             <div class="about-field">
               <label for="about-email">Email</label>
-              <input id="about-email" name="email" type="email" autocomplete="email" required />
+              <input
+                id="about-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
             </div>
             <div class="about-field about-message">
               <label for="about-message">Message</label>
-              <textarea id="about-message" name="message" rows="2" required></textarea>
+              <textarea
+                id="about-message"
+                name="message"
+                rows="2"
+                required
+              ></textarea>
             </div>
             <button type="submit">Send Message</button>
           </form>
