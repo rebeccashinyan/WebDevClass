@@ -1,7 +1,13 @@
+/* show the additional screenshot crops in the desktop galleries */
+.case-study--sakura-matcha .sakura-journey-detail {
+  display: none;
+}
+
 /* sakura matcha desktop */
 @media (min-width: 769px) {
   .case-study--sakura-matcha {
     --sakura-dark: #1f1814;
+    --sakura-dark-alt: #292019;
     --sakura-paper: #f7efe8;
     --sakura-ink: #3f2923;
     --sakura-rule: #d7c4b3;
@@ -15,14 +21,7 @@
   .case-study--sakura-matcha .case-study-main {
     width: 100%;
     max-width: none;
-    padding-top: 0;
-  }
-
-  /* keep the later chapters at their original width */
-  .case-study--sakura-matcha #problem ~ section {
-    width: 90%;
-    max-width: 1152px;
-    margin: 0 auto;
+    padding: 0;
   }
 
   .case-study--sakura-matcha .case-study-intro {
@@ -140,7 +139,8 @@
     font-size: 17px;
   }
 
-  .case-study--sakura-matcha #overview {
+  .case-study--sakura-matcha #overview,
+  .case-study--sakura-matcha #design-decisions {
     background: var(--sakura-dark);
   }
 
@@ -149,15 +149,17 @@
     line-height: 25px;
   }
 
-  /* the three problems */
-  .case-study--sakura-matcha #problem {
-    background: #292019;
+  .case-study--sakura-matcha #problem,
+  .case-study--sakura-matcha #final-experience {
+    background: var(--sakura-dark-alt);
   }
 
-  .case-study--sakura-matcha #problem > p {
+  .case-study--sakura-matcha #problem > p,
+  .case-study--sakura-matcha #final-experience > p {
     line-height: 28px;
   }
 
+  /* the three problems */
   .case-study--sakura-matcha #problem > ol {
     max-width: var(--sakura-reading-width);
     margin: 40px auto 0;
@@ -191,6 +193,329 @@
   .case-study--sakura-matcha #problem ul li + li {
     margin-top: 4px;
   }
+
+  /* numbered sections and dividers */
+  .case-study--sakura-matcha .sakura-decisions,
+  .case-study--sakura-matcha .sakura-journey,
+  .case-study--sakura-matcha .sakura-ai-panel > ol {
+    padding: 0;
+    list-style: none;
+  }
+
+  .case-study--sakura-matcha .sakura-decisions,
+  .case-study--sakura-matcha .sakura-journey {
+    max-width: 1080px;
+    margin: 0 auto;
+    color: white;
+    counter-reset: sakura-step;
+  }
+
+  .case-study--sakura-matcha .sakura-decisions > li,
+  .case-study--sakura-matcha .sakura-journey > li {
+    counter-increment: sakura-step;
+  }
+
+  .case-study--sakura-matcha .sakura-decisions > li + li,
+  .case-study--sakura-matcha .sakura-journey > li + li {
+    margin-top: 34px;
+    padding-top: 34px;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--sakura-matcha .sakura-decisions > li > h3::before,
+  .case-study--sakura-matcha .sakura-journey > li > h3::before {
+    content: counter(sakura-step) ". ";
+  }
+
+  .case-study--sakura-matcha .sakura-decisions > li:first-child > h3,
+  .case-study--sakura-matcha .sakura-decisions > li:first-child > p {
+    margin-left: max(0px, calc((100% - var(--sakura-reading-width)) / 2));
+  }
+
+  .case-study--sakura-matcha .sakura-decisions h3,
+  .case-study--sakura-matcha .sakura-journey h3,
+  .case-study--sakura-matcha .sakura-ai-panel h4 {
+    margin: 0;
+    font: 400 32px/37px var(--sakura-serif);
+  }
+
+  .case-study--sakura-matcha .sakura-decisions p,
+  .case-study--sakura-matcha .sakura-journey p {
+    max-width: 800px;
+    margin: 12px 0 0;
+    font-size: 17px;
+    line-height: 28px;
+  }
+
+  /* design decision exhibits */
+  .case-study--sakura-matcha .sakura-design-panel {
+    margin-top: 40px;
+    padding: clamp(24px, 4.4vw, 56px);
+    border: 1px solid var(--sakura-rule);
+    background: #f7f3ed;
+    color: black;
+  }
+
+  .case-study--sakura-matcha .sakura-design-panel figure {
+    margin: 0;
+    text-align: center;
+  }
+
+  .case-study--sakura-matcha .sakura-design-panel figure + figure {
+    margin-top: 56px;
+  }
+
+  .case-study--sakura-matcha .sakura-design-panel figcaption {
+    margin-bottom: 40px;
+    font: 13px/24px var(--case-mono);
+  }
+
+  .case-study--sakura-matcha .sakura-design-panel img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--sakura-rule);
+  }
+
+  .case-study--sakura-matcha .sakura-design-panel figure img {
+    width: var(--exhibit-width);
+    margin: 0 auto;
+  }
+
+  .case-study--sakura-matcha .sakura-brand-exhibits figure:nth-child(1) {
+    --exhibit-width: 464px;
+  }
+
+  .case-study--sakura-matcha .sakura-brand-exhibits figure:nth-child(2) img {
+    width: 171px;
+    aspect-ratio: 171 / 265;
+    object-fit: cover;
+  }
+
+  .case-study--sakura-matcha .sakura-brand-exhibits figure:nth-child(3) {
+    --exhibit-width: 400px;
+  }
+
+  .case-study--sakura-matcha .sakura-usability-exhibits figure:nth-child(1) {
+    --exhibit-width: 705px;
+  }
+
+  .case-study--sakura-matcha .sakura-usability-exhibits figure:nth-child(2) {
+    --exhibit-width: 465px;
+  }
+
+  /* ask sakura examples */
+  .case-study--sakura-matcha .sakura-ai-panel > ol {
+    margin: 44px 0 0;
+    counter-reset: sakura-feature;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel > ol > li {
+    counter-increment: sakura-feature;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel > ol > li + li {
+    margin-top: 60px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel h5 {
+    margin: 0;
+    font: 400 29px/33px var(--sakura-serif);
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel h5::before {
+    content: counter(sakura-feature) ". ";
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel > h4:not(:first-child) {
+    margin-top: 80px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails p + p {
+    margin-top: 20px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails ul {
+    margin: 12px 0 0;
+    padding-left: 30px;
+    font-size: 17px;
+    line-height: 28px;
+    list-style: disc outside;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails ul li + li {
+    margin-top: 4px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel .case-study-screens {
+    display: grid;
+    gap: 15px;
+    align-items: start;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities .case-study-screens {
+    max-width: 478px;
+    margin-top: 24px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel .case-study-screens img {
+    width: 100%;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-panel .sakura-pairing-screens {
+    position: relative;
+    gap: 19px;
+  }
+
+  .case-study--sakura-matcha .sakura-pairing-screens::before {
+    position: absolute;
+    top: 55%;
+    left: 23%;
+    width: 12.8%;
+    aspect-ratio: 61 / 100;
+    background: url("../img/case-studies/sakura-matcha/arrow-polygon.svg") center / contain no-repeat;
+    transform: rotate(-26.1deg);
+    content: "";
+  }
+
+  .case-study--sakura-matcha .sakura-pairing-screens img:first-child {
+    max-width: 91.2%;
+  }
+
+  .case-study--sakura-matcha .sakura-pairing-screens img:last-child {
+    position: relative;
+    justify-self: end;
+    max-width: 74.7%;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails .case-study-screens,
+  .case-study--sakura-matcha .sakura-ai-guardrails li > img {
+    margin-top: 40px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails .case-study-screens {
+    grid-template-columns: minmax(0, 422px) minmax(0, 447px);
+    gap: 32px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails li > img {
+    width: 441px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-guardrails .sakura-interaction-screens {
+    grid-template-columns: minmax(0, 606px) minmax(0, 192px);
+    gap: 14px 37px;
+  }
+
+  .case-study--sakura-matcha .sakura-interaction-screens img:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .case-study--sakura-matcha .sakura-interaction-screens img:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  /* final experience and case study footer */
+  .case-study--sakura-matcha #final-experience > video {
+    display: block;
+    width: 100%;
+    max-width: 1080px;
+    height: auto;
+    aspect-ratio: 1080 / 609;
+    margin: 55px auto 0;
+    border: 1px solid var(--sakura-rule);
+    background: #7d786f;
+  }
+
+  .case-study--sakura-matcha .sakura-journey {
+    margin-top: 34px;
+  }
+
+  .case-study--sakura-matcha .sakura-journey > li:first-child {
+    padding-top: 34px;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--sakura-matcha .sakura-journey img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #a48c7b;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-gallery {
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    margin-top: 40px;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-gallery img {
+    object-fit: cover;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-home {
+    grid-template-columns: minmax(0, 322px) minmax(0, 319px);
+    gap: 39px;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-home img:first-child {
+    aspect-ratio: 322 / 531;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-home .sakura-journey-detail {
+    aspect-ratio: 319 / 372;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-menu {
+    grid-template-columns: minmax(0, 477px) minmax(0, 388px);
+    gap: 58px;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-menu img:first-child {
+    aspect-ratio: 477 / 383;
+  }
+
+  .case-study--sakura-matcha .sakura-journey-menu .sakura-journey-detail {
+    aspect-ratio: 388 / 378;
+  }
+
+  .case-study--sakura-matcha .sakura-journey > li > img {
+    margin: 40px auto 0;
+  }
+
+  .case-study--sakura-matcha .sakura-journey > li:nth-child(3) > img {
+    width: 471px;
+  }
+
+  .case-study--sakura-matcha .sakura-journey > li:nth-child(4) > img {
+    width: 525px;
+  }
+
+  .case-study--sakura-matcha footer.case-study-shell {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: none;
+    padding: 35px max(5%, calc((100% - 1152px) / 2)) 47px;
+    background: var(--sakura-dark-alt);
+  }
+
+  .case-study--sakura-matcha footer.case-study-shell::before {
+    width: 100%;
+    border-top: 1px solid var(--facts-line);
+    content: "";
+  }
+
+  .case-study--sakura-matcha .case-study-back {
+    margin: 0;
+    color: #fcf3eb;
+  }
 }
 
 @media (min-width: 1050px) {
@@ -201,5 +526,48 @@
     justify-self: end;
     width: 1px;
     background: var(--sakura-rule);
+  }
+
+  /* alternate the text and screenshot columns */
+  .case-study--sakura-matcha .sakura-ai-capabilities > li {
+    display: grid;
+    grid-template-columns: 41.7% 38.8%;
+    justify-content: space-between;
+    align-items: start;
+    grid-template-rows: auto 1fr;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities h5 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities p {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities .case-study-screens {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    margin-top: 0;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities > li:nth-child(2) {
+    grid-template-columns: 32.8% 47.4%;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities > li:nth-child(2) h5,
+  .case-study--sakura-matcha .sakura-ai-capabilities > li:nth-child(2) p {
+    grid-column: 2;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities > li:nth-child(2) .case-study-screens {
+    grid-column: 1;
+    gap: 20px;
+  }
+
+  .case-study--sakura-matcha .sakura-ai-capabilities > li:nth-child(3) {
+    grid-template-columns: 44.8% 49.5%;
   }
 }

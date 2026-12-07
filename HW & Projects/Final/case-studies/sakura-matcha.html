@@ -132,9 +132,12 @@
           </ol>
         </section>
 
-        <section id="design-decisions" aria-labelledby="design-decisions-heading">
-          <h2 id="design-decisions-heading">03 — Three Key Decisions &amp; Design Exploration</h2>
-          <ol>
+        <section class="case-study-chapter" id="design-decisions" aria-labelledby="design-decisions-heading">
+          <h2 id="design-decisions-heading">
+            <span class="case-study-chapter-number">03</span>
+            Three Key Decisions &amp; Design Exploration
+          </h2>
+          <ol class="sakura-decisions" role="list">
             <li>
               <h3>Building a Recognizable Brand Identity</h3>
               <p>
@@ -148,36 +151,38 @@
                 draw directly from matcha and sakura, creating an atmosphere that
                 feels calm, soft, and premium.
               </p>
-              <figure>
-                <figcaption>Color exploration moodboard</figcaption>
-                <img
-                  src="../img/case-studies/sakura-matcha/moodboard.png"
-                  alt="Moodboard of color and texture references for the brand"
-                  width="560"
-                  height="325"
-                  loading="lazy"
-                />
-              </figure>
-              <figure>
-                <figcaption>Final color system</figcaption>
-                <img
-                  src="../img/case-studies/sakura-matcha/palette.png"
-                  alt="Final color system swatches"
-                  width="360"
-                  height="286"
-                  loading="lazy"
-                />
-              </figure>
-              <figure>
-                <figcaption>Homepage background-color tests</figcaption>
-                <img
-                  src="../img/case-studies/sakura-matcha/homepage-bg-tests.png"
-                  alt="Three homepage variations tested with different background colors"
-                  width="560"
-                  height="439"
-                  loading="lazy"
-                />
-              </figure>
+              <div class="sakura-design-panel sakura-brand-exhibits">
+                <figure>
+                  <figcaption>Color exploration moodboard</figcaption>
+                  <img
+                    src="../img/case-studies/sakura-matcha/moodboard.png"
+                    alt="Moodboard of color and texture references for the brand"
+                    width="560"
+                    height="325"
+                    loading="lazy"
+                  />
+                </figure>
+                <figure>
+                  <figcaption>Final color system</figcaption>
+                  <img
+                    src="../img/case-studies/sakura-matcha/palette.png"
+                    alt="Final color system swatches"
+                    width="360"
+                    height="286"
+                    loading="lazy"
+                  />
+                </figure>
+                <figure>
+                  <figcaption>Homepage background-color tests</figcaption>
+                  <img
+                    src="../img/case-studies/sakura-matcha/homepage-bg-tests.png"
+                    alt="Three homepage variations tested with different background colors"
+                    width="560"
+                    height="439"
+                    loading="lazy"
+                  />
+                </figure>
+              </div>
             </li>
             <li>
               <h3>Balancing Brand Expression with Usability</h3>
@@ -192,31 +197,33 @@
                 allows the website to feel visually expressive while remaining
                 clear and easy to use.
               </p>
-              <figure>
-                <figcaption>
-                  Separate About page (wireframe) → Integrated homepage experience
-                  (final design)
-                </figcaption>
-                <img
-                  src="../img/case-studies/sakura-matcha/wireframe-comparison.png"
-                  alt="Wireframe of a separate About page next to the integrated homepage design"
-                  width="640"
-                  height="326"
-                  loading="lazy"
-                />
-              </figure>
-              <figure>
-                <figcaption>
-                  Brand-heavy dark aesthetic vs. Menu readability and scannability
-                </figcaption>
-                <img
-                  src="../img/case-studies/sakura-matcha/menu-readability.png"
-                  alt="Dark brand-led menu layout compared with a more readable menu layout"
-                  width="560"
-                  height="491"
-                  loading="lazy"
-                />
-              </figure>
+              <div class="sakura-design-panel sakura-usability-exhibits">
+                <figure>
+                  <figcaption>
+                    Separate About page (wireframe) → Integrated homepage experience
+                    (final design)
+                  </figcaption>
+                  <img
+                    src="../img/case-studies/sakura-matcha/wireframe-comparison.png"
+                    alt="Wireframe of a separate About page next to the integrated homepage design"
+                    width="640"
+                    height="326"
+                    loading="lazy"
+                  />
+                </figure>
+                <figure>
+                  <figcaption>
+                    Brand-heavy dark aesthetic vs. Menu readability and scannability
+                  </figcaption>
+                  <img
+                    src="../img/case-studies/sakura-matcha/menu-readability.png"
+                    alt="Dark brand-led menu layout compared with a more readable menu layout"
+                    width="560"
+                    height="491"
+                    loading="lazy"
+                  />
+                </figure>
+              </div>
             </li>
             <li>
               <h3>Supporting Menu Decisions with an AI Assistant</h3>
@@ -225,201 +232,206 @@
                 customers who may be unfamiliar with matcha or uncertain about
                 what to order.
               </p>
-              <h4>Core AI Capabilities</h4>
-              <ol>
-                <li>
-                  <h5>Personalized Recommendations</h5>
-                  <p>
-                    When customers are unsure what to choose, Ask Sakura
-                    interprets preferences such as flavor, sweetness, matcha
-                    intensity, temperature, and dietary needs. When necessary, it
-                    asks follow-up questions to better understand what the
-                    customer is looking for, then recommends up to three matching
-                    menu items. Recommendations are presented as structured Menu
-                    Item Cards so customers can quickly compare key product
-                    information.
-                  </p>
-                  <div class="case-study-screens">
+              <div class="sakura-design-panel sakura-ai-panel">
+                <h4>Core AI Capabilities</h4>
+                <ol class="sakura-ai-capabilities" role="list">
+                  <li>
+                    <h5>Personalized Recommendations</h5>
+                    <p>
+                      When customers are unsure what to choose, Ask Sakura
+                      interprets preferences such as flavor, sweetness, matcha
+                      intensity, temperature, and dietary needs. When necessary, it
+                      asks follow-up questions to better understand what the
+                      customer is looking for, then recommends up to three matching
+                      menu items. Recommendations are presented as structured Menu
+                      Item Cards so customers can quickly compare key product
+                      information.
+                    </p>
+                    <div class="case-study-screens">
+                      <img
+                        src="../img/case-studies/sakura-matcha/personalized-1.png"
+                        alt="Ask Sakura asking a follow-up question about preferences"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/personalized-2.png"
+                        alt="Recommended menu items shown as structured cards"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                    </div>
+                  </li>
+                  <li>
+                    <h5>Conversational Filtering</h5>
+                    <p>
+                      Ask Sakura translates natural-language constraints into
+                      structured menu filters. When a customer asks for something
+                      like “an iced dairy-free drink under $8,” the corresponding
+                      conditions appear as editable tags in the Active Filter Panel,
+                      which displays only matching menu items. Customers can remove
+                      individual tags to broaden or adjust the results without
+                      restarting the conversation.
+                    </p>
+                    <div class="case-study-screens">
+                      <img
+                        src="../img/case-studies/sakura-matcha/filtering-1.png"
+                        alt="A natural-language request turned into filter tags"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/filtering-2.png"
+                        alt="Menu results matching the active filters"
+                        width="420"
+                        height="276"
+                        loading="lazy"
+                      />
+                    </div>
+                  </li>
+                  <li>
+                    <h5>Drink, Dessert &amp; Soft Serve Pairing</h5>
+                    <p>
+                      Customers who have already selected an item can ask Ask Sakura
+                      to find a complementary drink, dessert, or soft serve. The
+                      assistant considers the existing item, desired pairing
+                      category, and preferred direction, such as similar,
+                      contrasting, light, or rich, before recommending a compatible
+                      option. The result explains the pairing rationale and shows
+                      the combined price of both items.
+                    </p>
+                    <div class="case-study-screens sakura-pairing-screens">
+                      <img
+                        src="../img/case-studies/sakura-matcha/pairing-1.png"
+                        alt="Ask Sakura collecting the item and pairing direction"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/pairing-2.png"
+                        alt="The paired result with its combined price"
+                        width="420"
+                        height="135"
+                        loading="lazy"
+                      />
+                    </div>
+                  </li>
+                </ol>
+                <h4>Guardrails &amp; Supporting Behaviors</h4>
+                <ol class="sakura-ai-guardrails" role="list">
+                  <li>
+                    <h5>Allergy &amp; Dietary Safety</h5>
+                    <p>
+                      When a customer mentions a dietary restriction covered by the
+                      system’s structured filters—dairy-free, vegan, or
+                      gluten-free—the assistant recommends only items that meet that
+                      condition. The corresponding restriction is also automatically
+                      added to the Active Filter Panel, and a warning notice appears
+                      below the response.
+                    </p>
+                    <p>
+                      For allergens without structured filters, such as nuts or
+                      eggs, Ask Sakura avoids making unsupported safety claims and
+                      instead prompts customers to verify ingredients and
+                      cross-contact information.
+                    </p>
+                    <div class="case-study-screens">
+                      <img
+                        src="../img/case-studies/sakura-matcha/allergy-1.png"
+                        alt="A dietary restriction added to the active filters"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/allergy-2.png"
+                        alt="A warning notice shown beneath an allergy-related answer"
+                        width="420"
+                        height="213"
+                        loading="lazy"
+                      />
+                    </div>
+                  </li>
+                  <li>
+                    <h5>Grounded Café Information</h5>
+                    <p>
+                      Ask Sakura can answer verified questions about opening hours,
+                      location, contact details, and the café space, while avoiding
+                      real-time claims it cannot verify, such as whether the café is
+                      currently open.
+                    </p>
                     <img
-                      src="../img/case-studies/sakura-matcha/personalized-1.png"
-                      alt="Ask Sakura asking a follow-up question about preferences"
-                      width="420"
-                      height="213"
+                      src="../img/case-studies/sakura-matcha/cafe-info.png"
+                      alt="Ask Sakura answering questions about the café"
+                      width="560"
+                      height="283"
                       loading="lazy"
                     />
-                    <img
-                      src="../img/case-studies/sakura-matcha/personalized-2.png"
-                      alt="Recommended menu items shown as structured cards"
-                      width="420"
-                      height="213"
-                      loading="lazy"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <h5>Conversational Filtering</h5>
-                  <p>
-                    Ask Sakura translates natural-language constraints into
-                    structured menu filters. When a customer asks for something
-                    like “an iced dairy-free drink under $8,” the corresponding
-                    conditions appear as editable tags in the Active Filter Panel,
-                    which displays only matching menu items. Customers can remove
-                    individual tags to broaden or adjust the results without
-                    restarting the conversation.
-                  </p>
-                  <div class="case-study-screens">
-                    <img
-                      src="../img/case-studies/sakura-matcha/filtering-1.png"
-                      alt="A natural-language request turned into filter tags"
-                      width="420"
-                      height="213"
-                      loading="lazy"
-                    />
-                    <img
-                      src="../img/case-studies/sakura-matcha/filtering-2.png"
-                      alt="Menu results matching the active filters"
-                      width="420"
-                      height="276"
-                      loading="lazy"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <h5>Drink, Dessert &amp; Soft Serve Pairing</h5>
-                  <p>
-                    Customers who have already selected an item can ask Ask Sakura
-                    to find a complementary drink, dessert, or soft serve. The
-                    assistant considers the existing item, desired pairing
-                    category, and preferred direction, such as similar,
-                    contrasting, light, or rich, before recommending a compatible
-                    option. The result explains the pairing rationale and shows
-                    the combined price of both items.
-                  </p>
-                  <div class="case-study-screens">
-                    <img
-                      src="../img/case-studies/sakura-matcha/pairing-1.png"
-                      alt="Ask Sakura collecting the item and pairing direction"
-                      width="420"
-                      height="213"
-                      loading="lazy"
-                    />
-                    <img
-                      src="../img/case-studies/sakura-matcha/pairing-2.png"
-                      alt="The paired result with its combined price"
-                      width="420"
-                      height="135"
-                      loading="lazy"
-                    />
-                  </div>
-                </li>
-              </ol>
-              <h4>Guardrails &amp; Supporting Behaviors</h4>
-              <ol>
-                <li>
-                  <h5>Allergy &amp; Dietary Safety</h5>
-                  <p>
-                    When a customer mentions a dietary restriction covered by the
-                    system’s structured filters—dairy-free, vegan, or
-                    gluten-free—the assistant recommends only items that meet that
-                    condition. The corresponding restriction is also automatically
-                    added to the Active Filter Panel, and a warning notice appears
-                    below the response.
-                  </p>
-                  <p>
-                    For allergens without structured filters, such as nuts or
-                    eggs, Ask Sakura avoids making unsupported safety claims and
-                    instead prompts customers to verify ingredients and
-                    cross-contact information.
-                  </p>
-                  <div class="case-study-screens">
-                    <img
-                      src="../img/case-studies/sakura-matcha/allergy-1.png"
-                      alt="A dietary restriction added to the active filters"
-                      width="420"
-                      height="213"
-                      loading="lazy"
-                    />
-                    <img
-                      src="../img/case-studies/sakura-matcha/allergy-2.png"
-                      alt="A warning notice shown beneath an allergy-related answer"
-                      width="420"
-                      height="213"
-                      loading="lazy"
-                    />
-                  </div>
-                </li>
-                <li>
-                  <h5>Grounded Café Information</h5>
-                  <p>
-                    Ask Sakura can answer verified questions about opening hours,
-                    location, contact details, and the café space, while avoiding
-                    real-time claims it cannot verify, such as whether the café is
-                    currently open.
-                  </p>
-                  <img
-                    src="../img/case-studies/sakura-matcha/cafe-info.png"
-                    alt="Ask Sakura answering questions about the café"
-                    width="560"
-                    height="283"
-                    loading="lazy"
-                  />
-                </li>
-                <li>
-                  <h5>Interaction Support</h5>
-                  <p>
-                    Several interaction details support the overall conversational
-                    experience:
-                  </p>
-                  <ul>
-                    <li>
-                      8 suggested-prompt shortcuts displayed on the first turn to
-                      help users understand what they can ask
-                    </li>
-                    <li>A typewriter-effect welcome message</li>
-                    <li>
-                      A “Sakura is thinking…” loading state while a response is
-                      being generated
-                    </li>
-                    <li>
-                      Conversation context limited to the 12 most recent user and
-                      assistant messages
-                    </li>
-                    <li>
-                      Distinct error messages for a missing API key, failed
-                      request, or lost connection
-                    </li>
-                  </ul>
-                  <div class="case-study-screens">
-                    <img
-                      src="../img/case-studies/sakura-matcha/interaction-1.png"
-                      alt="Suggested-prompt shortcuts on the first turn"
-                      width="460"
-                      height="66"
-                      loading="lazy"
-                    />
-                    <img
-                      src="../img/case-studies/sakura-matcha/interaction-2.png"
-                      alt="An error message shown after a failed request"
-                      width="460"
-                      height="61"
-                      loading="lazy"
-                    />
-                    <img
-                      src="../img/case-studies/sakura-matcha/interaction-3.png"
-                      alt="The “Sakura is thinking…” loading state"
-                      width="270"
-                      height="99"
-                      loading="lazy"
-                    />
-                  </div>
-                </li>
-              </ol>
+                  </li>
+                  <li>
+                    <h5>Interaction Support</h5>
+                    <p>
+                      Several interaction details support the overall conversational
+                      experience:
+                    </p>
+                    <ul>
+                      <li>
+                        8 suggested-prompt shortcuts displayed on the first turn to
+                        help users understand what they can ask
+                      </li>
+                      <li>A typewriter-effect welcome message</li>
+                      <li>
+                        A “Sakura is thinking…” loading state while a response is
+                        being generated
+                      </li>
+                      <li>
+                        Conversation context limited to the 12 most recent user and
+                        assistant messages
+                      </li>
+                      <li>
+                        Distinct error messages for a missing API key, failed
+                        request, or lost connection
+                      </li>
+                    </ul>
+                    <div class="case-study-screens sakura-interaction-screens">
+                      <img
+                        src="../img/case-studies/sakura-matcha/interaction-1.png"
+                        alt="Suggested-prompt shortcuts on the first turn"
+                        width="460"
+                        height="66"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/interaction-2.png"
+                        alt="An error message shown after a failed request"
+                        width="460"
+                        height="61"
+                        loading="lazy"
+                      />
+                      <img
+                        src="../img/case-studies/sakura-matcha/interaction-3.png"
+                        alt="The “Sakura is thinking…” loading state"
+                        width="270"
+                        height="99"
+                        loading="lazy"
+                      />
+                    </div>
+                  </li>
+                </ol>
+              </div>
             </li>
           </ol>
         </section>
 
-        <section id="final-experience" aria-labelledby="final-experience-heading">
-          <h2 id="final-experience-heading">04 — The Final Experience</h2>
+        <section class="case-study-chapter" id="final-experience" aria-labelledby="final-experience-heading">
+          <h2 id="final-experience-heading">
+            <span class="case-study-chapter-number">04</span>
+            The Final Experience
+          </h2>
           <p>
             Sakura Matcha supports the customer journey from discovering the brand
             to exploring the menu, deciding what to order, and planning an
@@ -437,7 +449,7 @@
             <source src="../videos/case-studies/sakura-matcha/mvp-demo.mp4" type="video/mp4" />
             <a href="../videos/case-studies/sakura-matcha/mvp-demo.mp4">Watch the Sakura Matcha MVP walkthrough</a>
           </video>
-          <ol>
+          <ol class="sakura-journey" role="list">
             <li>
               <h3>Discover the Brand</h3>
               <p>
@@ -449,13 +461,23 @@
                 Sakura Matcha distinctive, and encourage customers to explore
                 further.
               </p>
-              <img
-                src="../img/case-studies/sakura-matcha/final-home.png"
-                alt="The Sakura Matcha homepage, including the brand introduction, customer reviews, and store gallery"
-                width="360"
-                height="1007"
-                loading="lazy"
-              />
+              <div class="sakura-journey-gallery sakura-journey-home">
+                <img
+                  src="../img/case-studies/sakura-matcha/final-home.png"
+                  alt="The café story and customer reviews on the Sakura Matcha homepage"
+                  width="360"
+                  height="1007"
+                  loading="lazy"
+                />
+                <img
+                  class="sakura-journey-detail"
+                  src="../img/case-studies/sakura-matcha/final-home.png"
+                  alt="A closer look at the café imagery and customer reviews"
+                  width="360"
+                  height="1007"
+                  loading="lazy"
+                />
+              </div>
             </li>
             <li>
               <h3>Explore the Menu</h3>
@@ -467,13 +489,23 @@
                 understand for customers with different levels of familiarity with
                 matcha.
               </p>
-              <img
-                src="../img/case-studies/sakura-matcha/final-menu.png"
-                alt="The Sakura Matcha menu page, including matcha drinks, desserts, and soft serve"
-                width="520"
-                height="918"
-                loading="lazy"
-              />
+              <div class="sakura-journey-gallery sakura-journey-menu">
+                <img
+                  src="../img/case-studies/sakura-matcha/final-menu.png"
+                  alt="Matcha drinks and desserts on the Sakura Matcha menu"
+                  width="520"
+                  height="918"
+                  loading="lazy"
+                />
+                <img
+                  class="sakura-journey-detail"
+                  src="../img/case-studies/sakura-matcha/final-menu.png"
+                  alt="A closer look at the desserts and soft-serve menu items"
+                  width="520"
+                  height="918"
+                  loading="lazy"
+                />
+              </div>
             </li>
             <li>
               <h3>Get Guidance from Ask Sakura</h3>
