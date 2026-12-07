@@ -24,11 +24,70 @@
     <main class="case-study-main case-study-shell">
       <article aria-labelledby="behind-the-trend-heading">
         <div class="case-study-intro">
+          <p>Social Media UX / Misinformation Design</p>
           <h1 id="behind-the-trend-heading">Behind the Trend</h1>
+          <p>See how many, not just how loud.</p>
+          <p>
+            A feature designed for Threads that helps users distinguish online
+            popularity from public consensus by revealing the activity behind
+            trending topics.
+          </p>
+          <div class="case-study-hero-images">
+            <img
+              src="../img/case-studies/behind-the-trend/screen-1-feed.png"
+              alt="Threads feed with a Behind the Trend card under a trending post"
+              width="176"
+              height="382"
+            />
+            <img
+              src="../img/case-studies/behind-the-trend/screen-3a-unusual.png"
+              alt="About this trend sheet showing 12,000 posts and comments from 300 accounts"
+              width="176"
+              height="382"
+            />
+            <img
+              src="../img/case-studies/behind-the-trend/screen-4-topic.png"
+              alt="Trending topic page with the card pinned above the posts"
+              width="176"
+              height="382"
+            />
+          </div>
         </div>
 
         <section id="project-overview" aria-labelledby="project-overview-heading">
           <h2 id="project-overview-heading">01 — Project Overview</h2>
+          <p>
+            When a topic goes viral on social media, its visibility can create the
+            impression that everyone shares the same opinion. However, thousands
+            of posts may come from a relatively small number of accounts.
+          </p>
+          <p>
+            Behind the Trend makes this information visible, helping users
+            interpret online discussions without judging the credibility of
+            individual opinions.
+          </p>
+          <ul class="case-study-facts">
+            <li><strong>Role:</strong> UX Research &amp; Design</li>
+            <li><strong>Project Type:</strong> Individual Project</li>
+            <li><strong>Tools:</strong> Figma, FigJam</li>
+          </ul>
+          <figure>
+            <video
+              controls
+              preload="metadata"
+              width="720"
+              height="405"
+              poster="../img/case-studies/behind-the-trend/pitch-video-poster.jpg"
+              aria-label="Product pitch video for Behind the Trend"
+            >
+              <source
+                src="../videos/case-studies/behind-the-trend/pitch-video.mp4"
+                type="video/mp4"
+              />
+              <a href="../videos/case-studies/behind-the-trend/pitch-video.mp4">Watch the Behind the Trend pitch video</a>
+            </video>
+            <figcaption>Product pitch video</figcaption>
+          </figure>
         </section>
 
         <section
@@ -36,6 +95,37 @@
           aria-labelledby="research-discovery-heading"
         >
           <h2 id="research-discovery-heading">02 — Research &amp; Discovery</h2>
+          <p>
+            Through affinity mapping, academic research, and competitive analysis
+            of three existing tools, I identified a gap: users can see how much
+            attention a topic receives, but have limited visibility into how many
+            accounts contribute to it.
+          </p>
+          <h3>How might we</h3>
+          <p>
+            Help young social media users distinguish genuine popularity from
+            potentially artificial amplification?
+          </p>
+          <figure>
+            <img
+              src="../img/case-studies/behind-the-trend/affinity-map.png"
+              alt="Affinity map of sticky notes in four clusters, from how misinformation spreads to information power and freedom of expression"
+              width="570"
+              height="801"
+              loading="lazy"
+            />
+            <figcaption>Affinity mapping</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../img/case-studies/behind-the-trend/competitive-analysis.png"
+              alt="Feature comparison of X About this account, X Community Notes, OSoMeNet and Behind the Trend"
+              width="650"
+              height="381"
+              loading="lazy"
+            />
+            <figcaption>Competitive analysis</figcaption>
+          </figure>
         </section>
 
         <section
@@ -45,6 +135,52 @@
           <h2 id="ideation-design-strategy-heading">
             03 — Ideation &amp; Design Strategy
           </h2>
+          <p>
+            I explored four design concepts and used MoSCoW prioritization to
+            narrow the scope to the Real vs Loud Meter, a feature that compares
+            discussion volume with the number of participating accounts.
+          </p>
+          <p>
+            Rather than creating a separate fact-checking tool, I integrated the
+            feature directly into the existing Threads experience.
+          </p>
+          <figure>
+            <img
+              src="../img/case-studies/behind-the-trend/design-approaches.png"
+              alt="Four design approaches on sticky notes, with approaches 1 and 2 chosen"
+              width="400"
+              height="302"
+              loading="lazy"
+            />
+            <img
+              src="../img/case-studies/behind-the-trend/matrix-2x2.png"
+              alt="Hand-drawn 2×2 matrix placing the four approaches by context provided and risk of false alarm"
+              width="400"
+              height="225"
+              loading="lazy"
+            />
+            <figcaption>Four design approaches and 2×2 matrix</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../img/case-studies/behind-the-trend/moscow.png"
+              alt="MoSCoW prioritization of must, should, could and won&#x27;t have features"
+              width="680"
+              height="470"
+              loading="lazy"
+            />
+            <figcaption>MoSCoW prioritization</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../img/case-studies/behind-the-trend/user-flow.png"
+              alt="Core user flow from scrolling the feed to tapping the meter, reading the explanation and sharing an opinion"
+              width="720"
+              height="217"
+              loading="lazy"
+            />
+            <figcaption>Core user flow</figcaption>
+          </figure>
         </section>
 
         <section
@@ -52,10 +188,251 @@
           aria-labelledby="testing-iteration-heading"
         >
           <h2 id="testing-iteration-heading">04 — Testing &amp; Iteration</h2>
+          <p>
+            User feedback revealed that numerical indicators were difficult to
+            interpret and that displaying the meter under every trending topic
+            could create visual clutter.
+          </p>
+          <p>I refined the design through three key changes:</p>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Before</th>
+                <th scope="col">After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Numbers without sufficient context</td>
+                <td>Plain-language explanations</td>
+              </tr>
+              <tr>
+                <td>Meter displayed on every trend</td>
+                <td>Threshold-based display</td>
+              </tr>
+              <tr>
+                <td>Numbers visible directly in the feed</td>
+                <td>Detailed analytics in a bottom sheet</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="case-study-screens">
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/sketch-1.jpg"
+                alt="Paper sketch of the feed, with the meter line reading 12,000 posts and comments from only 300 accounts"
+                width="420"
+                height="309"
+                loading="lazy"
+              />
+              <figcaption>Before — Original paper prototype</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/meter-post-final.png"
+                alt="Final trending post with a cream card reading Most of the discussion comes from a few accounts"
+                width="420"
+                height="274"
+                loading="lazy"
+              />
+              <figcaption>After — Final high-fidelity design</figcaption>
+            </figure>
+          </div>
         </section>
 
         <section id="final-design" aria-labelledby="final-design-heading">
           <h2 id="final-design-heading">05 — Final Design</h2>
+          <h3>High-Fidelity Prototype Overview</h3>
+          <p>
+            The final seven-screen prototype integrates trend analytics into the
+            existing Threads experience, guiding users from discovering trending
+            topics to understanding activity patterns and participating in
+            discussions.
+          </p>
+          <div class="case-study-prototype-flow">
+            <div class="case-study-screens">
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-1-feed.png"
+                  alt="Threads Feed screen"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>1. Threads Feed</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-2-trending.png"
+                  alt="Trending Topics List screen"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>2. Trending Topics List</figcaption>
+              </figure>
+            </div>
+            <p>Tap the card or View analytics</p>
+            <div class="case-study-screens">
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-3a-unusual.png"
+                  alt="Trend analytics sheet for unusual activity"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>3A. Unusual Activity</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-3b-typical.png"
+                  alt="Trend analytics sheet for typical activity"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>3B. Typical Activity</figcaption>
+              </figure>
+            </div>
+            <p>Tap View posts about this topic</p>
+            <div class="case-study-screens">
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-4-topic.png"
+                  alt="Trending Topic Page screen"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>4. Trending Topic Page</figcaption>
+              </figure>
+            </div>
+            <p>Tap Post</p>
+            <div class="case-study-screens">
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-5a-success.png"
+                  alt="Post success screen"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>5A. Post Success</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../img/case-studies/behind-the-trend/screen-5b-error.png"
+                  alt="Post error screen"
+                  width="164"
+                  height="356"
+                  loading="lazy"
+                />
+                <figcaption>5B. Post Error</figcaption>
+              </figure>
+            </div>
+          </div>
+          <h3>Discovering a trend</h3>
+          <div class="case-study-screens">
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-1-feed.png"
+                alt="Threads feed: a card under the Candidate A rally post, and a View analytics button under the typhoon post"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>1. Threads Feed</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-2-trending.png"
+                alt="Trending topics list where only Candidate A rally shows the card"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>2. Trending Topics List</figcaption>
+            </figure>
+          </div>
+          <p>
+            Contextual indicators appear directly within the feed and trending
+            topics list, highlighting unusual activity without interrupting the
+            browsing experience.
+          </p>
+          <h3>Understanding the numbers</h3>
+          <div class="case-study-screens">
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-3a-unusual.png"
+                alt="About this trend sheet: most of the discussion comes from a few accounts, 12,000 posts and comments from 300 accounts"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>3A. Unusual Activity</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-3b-typical.png"
+                alt="About this trend sheet: the discussion comes from many different accounts, 85,000 posts and comments from 41,000 accounts"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>3B. Typical Activity</figcaption>
+            </figure>
+          </div>
+          <p>
+            The Trend Analytics panel compares discussion volume with
+            participating accounts, using plain language to explain activity
+            patterns without making judgments about content credibility.
+          </p>
+          <h3>Exploring the discussion</h3>
+          <div class="case-study-screens">
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-4-topic.png"
+                alt="Trending topic page for Candidate A rally with posts and a Share your view box"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>4. Trending Topic Page</figcaption>
+            </figure>
+          </div>
+          <p>
+            Users can explore posts and comments related to a trending topic and
+            share their own perspectives directly within the discussion.
+          </p>
+          <h3>Participating in the conversation</h3>
+          <div class="case-study-screens">
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-5a-success.png"
+                alt="The new post highlighted at the top with a Your post is up toast"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>5A. Post Success</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../img/case-studies/behind-the-trend/screen-5b-error.png"
+                alt="An error toast reading Couldn&#x27;t post. Check your connection and try again, with a Retry button"
+                width="270"
+                height="585"
+                loading="lazy"
+              />
+              <figcaption>5B. Post Error</figcaption>
+            </figure>
+          </div>
+          <p>
+            Success and error states provide clear feedback, ensuring users
+            understand whether their contribution has been published and how to
+            recover if posting fails.
+          </p>
         </section>
 
         <section
@@ -65,6 +442,23 @@
           <h2 id="reflection-next-steps-heading">
             06 — Reflection &amp; Next Steps
           </h2>
+          <p>
+            This project taught me how to communicate complex data without
+            imposing judgments on users. Moving forward, I would use real platform
+            data to calibrate activity thresholds and explore more accurate
+            measures of account-level concentration.
+          </p>
+          <div class="case-study-prototype-link">
+            <h3>Explore the full design</h3>
+            <p>Final high-fidelity prototype</p>
+            <a
+              href="https://www.figma.com/design/TAYWuYLY1fULau1pdcVtlO/Project-2-Final-High-Fidelity-Design?node-id=0-1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Figma ↗
+            </a>
+          </div>
         </section>
       </article>
     </main>
