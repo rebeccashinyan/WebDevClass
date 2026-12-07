@@ -385,7 +385,7 @@
     width: min(64px, 100%);
     aspect-ratio: 4 / 1;
     margin: 8px auto 0;
-    background: url("../img/case-studies/behind-the-trend/flow-arrow.svg") center / contain no-repeat;
+    background: url("../../img/case-studies/behind-the-trend/flow-arrow.svg") center / contain no-repeat;
     content: "";
   }
 
@@ -457,7 +457,7 @@
     left: 0;
     width: 18px;
     height: 26px;
-    background: url("../img/case-studies/behind-the-trend/figma-icon.svg") center / contain no-repeat;
+    background: url("../../img/case-studies/behind-the-trend/figma-icon.svg") center / contain no-repeat;
     content: "";
   }
 

@@ -78,7 +78,7 @@
     width: 100%;
     aspect-ratio: 814 / 430;
     background: var(--sakura-dark)
-      url("../img/case-studies/sakura-matcha/hero-backdrop.png")
+      url("../../img/case-studies/sakura-matcha/hero-backdrop.png")
       center / cover no-repeat;
   }
 
@@ -373,7 +373,7 @@
     left: 23%;
     width: 12.8%;
     aspect-ratio: 61 / 100;
-    background: url("../img/case-studies/sakura-matcha/arrow-polygon.svg") center / contain no-repeat;
+    background: url("../../img/case-studies/sakura-matcha/arrow-polygon.svg") center / contain no-repeat;
     transform: rotate(-26.1deg);
     content: "";
   }
