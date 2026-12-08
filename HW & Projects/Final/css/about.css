@@ -2,11 +2,8 @@
   --about-red: #930500;
   --about-ink: #2b1e20;
   --about-cream: #fff8e7;
-  --about-card: #fffcf4;
   --about-line: #ccd9e7;
-  --about-warm-line: #dbc4b8;
   --about-form-line: rgba(149, 187, 234, 0.84);
-  --about-footer-line: rgba(149, 187, 234, 0.48);
   --about-heading: "Instrument Serif", Georgia, serif;
   --about-body: "Inter", Arial, sans-serif;
   --about-label: "IBM Plex Mono", monospace;
@@ -39,8 +36,7 @@
 .about-nav,
 .about-greeting,
 .about-dates,
-.about-contact-form,
-.about-signature {
+.about-contact-form {
   font: 13px/18px var(--about-label);
   letter-spacing: 0.6px;
 }
@@ -86,13 +82,12 @@
 }
 
 .about-intro {
-  padding: 28px 0 18px;
-  border-top: 1px solid #d6bcc0;
-  border-bottom: 1px solid #d6bcc0;
+  padding: 30px 0 18px;
 }
 
 .about-greeting {
-  margin: 0;
+  margin: 0 0 0 5px;
+  font-size: 25px;
 }
 
 .about-hero h1 {
@@ -193,16 +188,11 @@
 
 /* Skills cards */
 .about-skills {
-  padding: 36px 0 41px;
-  background-color: var(--about-cream);
-}
-
-.about-skills .about-container {
-  border-top: 1px solid var(--about-warm-line);
+  padding: 53px 0 32px;
 }
 
 .about-skills h2 {
-  margin: 16px 0 20px;
+  margin: 0 0 20px;
 }
 
 .about-skill-cards {
@@ -214,29 +204,26 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  min-height: 221px;
-  padding: 15px 20px 19px;
-  border: 1px solid #e5d6c9;
-  border-top: 2px solid var(--about-red);
-  background-color: var(--about-card);
+  min-height: 250px;
+  padding: 18px 21px 17px;
+  border: 1px solid var(--about-line);
+  background-color: white;
 }
 
 .about-design {
-  flex: 280;
+  flex: 278;
 }
 
 .about-build {
-  flex: 380;
+  flex: 378;
 }
 
 .about-analyze {
-  flex: 322;
+  flex: 320;
 }
 
 .about-skill-card h3 {
   margin: 0;
-  padding-bottom: 7px;
-  border-bottom: 1px solid var(--about-warm-line);
   color: var(--about-red);
   font-size: 42px;
   line-height: 43px;
@@ -247,10 +234,18 @@
   flex: 1;
   flex-wrap: wrap;
   align-content: center;
-  row-gap: 18px;
-  margin: 7px 0 0;
-  padding: 0;
+  row-gap: 16px;
+  margin: 16px 0 0;
+  padding: 0 15px;
   list-style: none;
+}
+
+.about-design .about-skill-icons {
+  padding-inline: 8px;
+}
+
+.about-analyze .about-skill-icons {
+  padding-inline: 20px;
 }
 
 .about-skill-icons li {
@@ -265,19 +260,19 @@
 
 .about-skill-icons img {
   display: block;
-  width: 45px;
-  height: 45px;
-  padding: 4px;
-  border: 1px solid #e8d8c6;
-  border-radius: 5px;
+  width: 68px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  padding: 6px;
+  border: 1.5px solid #e8d8c6;
+  border-radius: 8px;
   background-color: var(--about-cream);
   object-fit: contain;
 }
 
 .about-design .about-skill-icons img {
-  width: 40px;
-  height: 40px;
-  border-radius: 2px;
+  width: 61px;
+  border-radius: 3px;
 }
 
 /* Experience timeline */
@@ -287,8 +282,7 @@
 
 .about-journey-layout {
   display: flex;
-  padding-top: 21px;
-  border-top: 1px solid var(--about-line);
+  padding-top: 22px;
 }
 
 .about-journey h2 {
@@ -322,6 +316,10 @@
 
 .about-experience + .about-experience {
   margin-top: 16px;
+}
+
+.about-experience:last-child {
+  border-bottom: 0;
 }
 
 .about-experience-copy {
@@ -387,23 +385,13 @@
   display: flex;
   justify-content: space-between;
   gap: 32px;
-  padding: 24px 0 38px;
-  border-top: 1px solid var(--about-footer-line);
-  border-bottom: 1px solid var(--about-footer-line);
 }
 
 .about-contact h2 {
-  margin: 0 0 12px;
+  margin: 0 0 24px;
   color: inherit;
   font-size: 67px;
   line-height: 73px;
-}
-
-.about-contact-copy p {
-  max-width: 441px;
-  margin: 0 0 28px;
-  font-size: 19px;
-  line-height: 28px;
 }
 
 .about-contact .footer-links {
@@ -494,8 +482,10 @@
   outline-offset: 3px;
 }
 
-.about-signature {
-  margin: 22px 0 0;
+@media (min-width: 769px) {
+  .about-contact {
+    padding: 65px 0 102px;
+  }
 }
 
 @media (min-width: 1280px) {
