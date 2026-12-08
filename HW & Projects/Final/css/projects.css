@@ -184,10 +184,6 @@
   aspect-ratio: 563 / 345;
 }
 
-.project-cover--placeholder {
-  background-color: #e0e0e0;
-}
-
 .project-cover img {
   display: block;
   width: 100%;
