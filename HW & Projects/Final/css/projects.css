@@ -174,8 +174,7 @@
 }
 
 .project-cover--goal img,
-.project-cover--sakura img,
-.project-cover--board img {
+.project-cover--sakura img {
   position: absolute;
   width: var(--crop-width);
   height: auto;
@@ -193,12 +192,6 @@
   --crop-width: 115.34%;
   --crop-left: -7.61%;
   --crop-top: -112.09%;
-}
-
-.project-cover--board {
-  --crop-width: 101.01%;
-  --crop-left: -0.51%;
-  --crop-top: -73.07%;
 }
 
 .project-meta {
