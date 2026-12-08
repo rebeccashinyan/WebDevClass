@@ -118,6 +118,64 @@
   margin-top: 15px;
 }
 
+/* about intro animation */
+.about-type-line {
+  position: relative;
+  display: inline-block;
+}
+
+.about-type-output {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-height: 100%;
+  white-space: pre;
+}
+
+.about-intro.is-typing .about-type-output {
+  display: block;
+}
+
+.about-intro.is-typing .about-type-text,
+.about-intro.is-typing .about-bio p {
+  opacity: 0;
+}
+
+.about-intro.is-typing .about-type-output.has-cursor::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 2px;
+  height: 0.75em;
+  background: currentColor;
+  transform: translateY(-50%);
+  animation: about-cursor-blink 700ms step-end infinite;
+}
+
+@keyframes about-cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.about-intro.is-revealed .about-bio p {
+  animation: about-bio-in 350ms ease-out both;
+}
+
+@keyframes about-bio-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .about-portrait {
   display: flex;
   align-items: center;

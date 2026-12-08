@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/about.css" />
     <link rel="stylesheet" href="css/mobile.css" />
+    <script src="js/about-intro.js" defer></script>
   </head>
 
   <body class="about-page">
@@ -29,8 +30,22 @@
       >
         <div class="about-hero-text">
           <div class="about-intro">
-            <p class="about-greeting">Hi! I’m</p>
-            <h1 id="about-heading">Rebecca<br />Wang</h1>
+            <p class="about-greeting">
+              <span class="about-type-line" data-type-delay="95">
+                <span class="about-type-text">Hi! I’m</span>
+                <span class="about-type-output" aria-hidden="true"></span>
+              </span>
+            </p>
+            <h1 id="about-heading">
+              <span class="about-type-line" data-type-delay="150">
+                <span class="about-type-text">Rebecca</span>
+                <span class="about-type-output" aria-hidden="true"></span>
+              </span><br />
+              <span class="about-type-line" data-type-delay="150" data-first-delay="200">
+                <span class="about-type-text">Wang</span>
+                <span class="about-type-output" aria-hidden="true"></span>
+              </span>
+            </h1>
             <div class="about-bio">
               <p>
                 I’m an undergraduate at New York University, majoring in Data
@@ -96,7 +111,9 @@
                 <li><img src="img/skills icons/python.png" alt="Python" /></li>
                 <li><img src="img/skills icons/sql.png" alt="SQL" /></li>
                 <li><img src="img/skills icons/pandas.png" alt="pandas" /></li>
-                <li><img src="img/skills icons/pytorch.png" alt="PyTorch" /></li>
+                <li>
+                  <img src="img/skills icons/pytorch.png" alt="PyTorch" />
+                </li>
               </ul>
             </article>
           </div>
@@ -143,7 +160,10 @@
                 </p>
               </div>
               <div class="about-company-logo about-bbb">
-                <img src="img/skills icons/bbb.png" alt="Better Business Bureau" />
+                <img
+                  src="img/skills icons/bbb.png"
+                  alt="Better Business Bureau"
+                />
               </div>
             </li>
             <li class="about-experience">
