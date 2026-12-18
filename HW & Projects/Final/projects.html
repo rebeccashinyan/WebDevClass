@@ -99,9 +99,20 @@
       <section id="projects" aria-labelledby="projects-heading">
         <div class="projects-title projects-shell">
           <h1 id="projects-heading">Projects</h1>
+          <div class="project-filters is-hidden" role="group" aria-label="Filter projects">
+            <button type="button" data-project-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" data-project-filter="product-design" aria-pressed="false">
+              Product Design
+            </button>
+            <button type="button" data-project-filter="data-science" aria-pressed="false">
+              Data Science
+            </button>
+          </div>
         </div>
 
-        <section class="project-group" aria-labelledby="product-heading">
+        <section class="project-group" aria-labelledby="product-heading" data-project-category="product-design">
           <div class="projects-shell">
             <h2 id="product-heading" class="project-category">Product Design</h2>
 
@@ -191,7 +202,7 @@
           </div>
         </section>
 
-        <section class="project-group project-group--data" aria-labelledby="data-heading">
+        <section class="project-group project-group--data" aria-labelledby="data-heading" data-project-category="data-science">
           <div class="projects-shell">
             <h2 id="data-heading" class="project-category">Data Science</h2>
 
@@ -264,6 +275,7 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="js/scroll-reveal.js"></script>
+    <script src="js/project-filters.js"></script>
     <div class="project-cursor" aria-hidden="true"></div>
     <script src="js/project-cursor.js"></script>
   </body>

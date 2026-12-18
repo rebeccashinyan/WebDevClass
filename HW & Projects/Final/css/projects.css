@@ -151,6 +151,10 @@
 
 /* Projects */
 .projects-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 20px;
   padding: 56px 0 23px;
 }
 
@@ -159,6 +163,44 @@
   color: var(--red);
   font: 112px/1 var(--display-font);
   letter-spacing: -2.4px;
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.project-filters.is-hidden,
+.project-group.is-hidden {
+  display: none;
+}
+
+.project-filters button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--red);
+  border-radius: 999px;
+  background: white;
+  color: var(--red);
+  font: 13px/18px var(--mono-font);
+  cursor: pointer;
+}
+
+.project-filters button:hover {
+  background: #fff1ef;
+}
+
+.project-filters button[aria-pressed="true"] {
+  background: var(--red);
+  color: white;
+}
+
+.project-filters button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
 }
 
 .project-group {
