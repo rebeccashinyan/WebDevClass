@@ -6,6 +6,12 @@ For my final project, I continued working on the personal portfolio website from
 
 [View my Final website](https://rebeccashinyan.github.io/WebDevClass/HW%20%26%20Projects/Final/)
 
+## Project Documentation
+
+- [Final Presentation](WedDev%20Final%20Presentation%20Rebecca%20Wang.pdf)
+- [Development Process — GitHub Commit History](https://github.com/rebeccashinyan/WebDevClass/commits/main/HW%20%26%20Projects/Final/)
+- [Visual Design and Iterations — Figma](https://www.figma.com/design/Ej6xap7gfjw4K1UvDo419d/Untitled?node-id=220-2&t=u4YjaxmYJqc61ZcR-1)
+
 ## Changes and additions to my project
 
 - Redesigned the color palette, visual style, and layouts
