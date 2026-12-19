@@ -37,15 +37,19 @@ Finally, `onUpdate` tells ScrollTrigger to run the `updateReadingProgress` funct
 ## What I learned in order to accomplish my project
 
 - Turning a Figma design into a responsive website.
+
   I learned how to use Flexbox, CSS Grid, and media queries to adapt my portfolio for desktop and mobile.
 
 - Using scroll position to guide the reader.
+
   I learned how to use GSAP ScrollTrigger to display reading progress.
 
 - JavaScript and CSS animations.
+
   I used JavaScript to control the typing speed and pause between my first and last name, then used CSS to fade in both intro paragraphs together.
 
 - Reusing code across pages.
+
   I learned how to share one sidebar layout and script across case studies with different numbers of chapters.
 
 ## Next steps
