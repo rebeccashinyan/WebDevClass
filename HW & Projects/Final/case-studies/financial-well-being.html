@@ -3,13 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Financial Well-Being Analysis | Rebecca Wang</title>
+    <title>Mind over Money | Rebecca Wang</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/case-studies/case-study.css" />
+    <link rel="stylesheet" href="../css/case-studies/data-science.css" />
+    <link rel="stylesheet" href="../css/case-studies/financial-well-being.css" />
     <link rel="stylesheet" href="../css/mobile.css" />
   </head>
 
-  <body class="case-study-page">
+  <body class="case-study-page case-study--data-science case-study--financial-well-being">
     <header class="case-study-header case-study-shell">
       <a class="case-study-brand" href="../index.html">Rebecca Wang</a>
       <nav aria-label="Main navigation">
@@ -22,7 +24,124 @@
     </header>
 
     <main class="case-study-main case-study-shell">
-      <a class="case-study-back" href="../projects.html">← Back to Projects</a>
+      <article aria-labelledby="financial-well-being-heading">
+        <div class="case-study-intro">
+          <div class="case-study-shell data-hero-layout">
+            <div class="data-hero-copy">
+              <p class="data-hero-label">
+                Data Analysis / Machine Learning /<br />
+                Behavioral Finance
+              </p>
+              <h1 id="financial-well-being-heading">Mind over<br />Money</h1>
+              <p class="data-hero-description">
+                Exploring the gap between what people think they know about
+                money, what they actually know, and how they manage their
+                finances.
+              </p>
+            </div>
+            <div class="data-artwork">
+              <figure class="data-figure financial-matrix">
+                <figcaption class="data-figure-heading">
+                  <p class="data-figure-label">FIG. 01 &nbsp; / &nbsp; NFCS 2024</p>
+                  <p class="data-figure-title">Confidence vs. competence</p>
+                </figcaption>
+                <div class="confidence-matrix">
+                  <div class="matrix-cell realistic-low">
+                    <span>11,649</span><p>Realistic-low</p>
+                  </div>
+                  <div class="matrix-cell underconfident">
+                    <span>4,698</span><p>Underconfident</p>
+                  </div>
+                  <div class="matrix-cell overconfident">
+                    <span>4,466</span><p>Overconfident</p>
+                  </div>
+                  <div class="matrix-cell realistic-high">
+                    <span>4,217</span><p>Realistic-high</p>
+                  </div>
+                </div>
+                <p class="data-figure-caption">
+                  Rows: confidence &nbsp; / &nbsp; Columns: competence
+                </p>
+              </figure>
+
+              <figure class="data-figure financial-emergency">
+                <figcaption class="data-figure-heading">
+                  <p class="data-figure-label">FIG. 02 &nbsp; / &nbsp; NFCS 2024</p>
+                  <p class="data-figure-title">Covering a $2,000 emergency</p>
+                </figcaption>
+                <div class="emergency-chart" role="img" aria-label="Mean confidence scores are highest for the realistic-high group, followed by the underconfident, overconfident, and realistic-low groups.">
+                  <div class="emergency-scale" aria-hidden="true">
+                    <span>4</span><span>3</span><span>2</span><span>1</span><span>0</span>
+                  </div>
+                  <div class="emergency-gridlines" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="emergency-group realistic-high">
+                    <div class="emergency-plot"><div class="emergency-bar"></div></div>
+                    <div class="emergency-label"><span>Realistic-high</span></div>
+                  </div>
+                  <div class="emergency-group overconfident">
+                    <div class="emergency-plot"><div class="emergency-bar"></div></div>
+                    <div class="emergency-label"><span>Over<br class="emergency-label-break" />confident</span></div>
+                  </div>
+                  <div class="emergency-group underconfident">
+                    <div class="emergency-plot"><div class="emergency-bar"></div></div>
+                    <div class="emergency-label"><span>Under<br class="emergency-label-break" />confident</span></div>
+                  </div>
+                  <div class="emergency-group realistic-low">
+                    <div class="emergency-plot"><div class="emergency-bar"></div></div>
+                    <div class="emergency-label"><span>Realistic-low</span></div>
+                  </div>
+                </div>
+                <p class="data-figure-caption">
+                  Mean confidence score &nbsp; / &nbsp; 1 = low, 4 = high
+                </p>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <section id="overview" class="data-case-overview" aria-labelledby="overview-heading">
+          <div class="case-study-shell data-overview-inner">
+            <h2 id="overview-heading">
+              <span class="case-study-chapter-number">01</span>
+              Overview
+            </h2>
+            <div class="data-reading-column">
+              <p>
+                How closely does financial confidence match what people know
+                about money? For Mind&nbsp;over&nbsp;Money, our team analyzed responses from
+                approximately 25,539 U.S. adults in the 2024 National Financial
+                Capability Study (NFCS). We compared how participants rated
+                their own knowledge with how they scored on financial literacy
+                questions.
+              </p>
+              <p>
+                We used exploratory analysis and data visualization to examine
+                how people who overestimated or underestimated their knowledge
+                managed their finances. We then trained Random Forest
+                classifiers to test whether indicators of financial well-being
+                could predict participants’ confidence and financial competence.
+              </p>
+              <ul class="case-study-facts">
+                <li><strong>Project type:</strong><span>Academic team project</span></li>
+                <li><strong>Data source:</strong><span>2024 National Financial Capability Study (NFCS)</span></li>
+                <li><strong>Dataset:</strong><span>Approximately 25,539 U.S. adults across 50 states</span></li>
+                <li>
+                  <strong>Methods:</strong>
+                  <span>Exploratory data analysis, data visualization, feature engineering, and Random&nbsp;Forest&nbsp;classification</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </article>
     </main>
+
+    <footer class="data-case-footer">
+      <div class="case-study-shell">
+        <a class="case-study-back" href="../projects.html">Back to Projects</a>
+      </div>
+    </footer>
   </body>
 </html>

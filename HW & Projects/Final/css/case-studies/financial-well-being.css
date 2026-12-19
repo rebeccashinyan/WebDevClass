@@ -1,0 +1,180 @@
+/* Mind over Money */
+.case-study--financial-well-being {
+  --data-wash: #faf8ef;
+  --data-heading: #253729;
+  --data-ink: #29362a;
+  --data-muted: #526140;
+  --facts-line: #d9d5be;
+  --facts-label: #796633;
+  --data-title-size: 78px;
+  --data-title-line: 73px;
+  --data-figure-bg: #fdfcf6;
+  --data-figure-heading: #233529;
+  --data-figure-label: #847035;
+  --figure-heading-height: 61px;
+}
+
+.case-study--financial-well-being .data-artwork {
+  background-image: url("../../img/case-studies/financial-well-being/hero-background.png");
+}
+
+.financial-matrix {
+  --figure-width: 326px;
+  --figure-height: 288px;
+  --figure-left: 53px;
+  --figure-top: 54px;
+}
+
+.financial-emergency {
+  --figure-width: 360px;
+  --figure-height: 261px;
+  --figure-left: 401px;
+  --figure-top: 113px;
+}
+
+.realistic-low {
+  --group-color: #304e39;
+}
+
+.underconfident {
+  --group-color: #91ad84;
+}
+
+.overconfident {
+  --group-color: #ddc689;
+}
+
+.realistic-high {
+  --group-color: #dce7d1;
+}
+
+/* Confidence and competence matrix */
+.confidence-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.matrix-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  min-height: 85px;
+  background-color: var(--group-color);
+  color: #233529;
+}
+
+.matrix-cell.realistic-low {
+  color: #fdfcf6;
+}
+
+.matrix-cell span {
+  font: 400 32px/34px var(--data-serif);
+}
+
+.matrix-cell p {
+  margin: 0;
+  text-align: center;
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.financial-matrix .data-figure-caption {
+  min-height: 33px;
+  color: #59634c;
+  line-height: 14px;
+}
+
+/* Emergency confidence chart */
+.emergency-chart {
+  position: relative;
+  display: flex;
+  height: 145px;
+  color: #59634c;
+}
+
+.emergency-scale {
+  display: flex;
+  flex: 0 0 16px;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 126px;
+  font: 9px/10px var(--case-mono);
+}
+
+.emergency-group {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.emergency-gridlines {
+  position: absolute;
+  top: 5px;
+  left: 16px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.emergency-gridlines span {
+  border-top: 1px solid #dedfd1;
+}
+
+.emergency-plot {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 121px;
+}
+
+.emergency-bar {
+  width: 48px;
+  max-width: 90%;
+  background-color: var(--group-color);
+}
+
+.realistic-high .emergency-bar {
+  height: 104.69px;
+}
+
+.overconfident .emergency-bar {
+  height: 89.61px;
+}
+
+.underconfident .emergency-bar {
+  height: 92.8px;
+}
+
+.realistic-low .emergency-bar {
+  height: 71.63px;
+}
+
+.emergency-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  border-top: 1px solid #8c927b;
+  text-align: center;
+  color: #233529;
+  font: 8.6px/12px var(--case-mono);
+}
+
+.emergency-label-break {
+  display: none;
+}
+
+.financial-emergency .data-figure-caption {
+  color: #59634c;
+  line-height: 14px;
+}
+
+@media (max-width: 460px) {
+  .emergency-label-break {
+    display: inline;
+  }
+}

@@ -1,0 +1,146 @@
+/* Music Genre Classification */
+.case-study--spotify-genre-prediction {
+  --data-wash: #f4f9ef;
+  --data-heading: #1b412f;
+  --data-ink: #24372b;
+  --data-muted: #396249;
+  --facts-line: #cbdac7;
+  --facts-label: #396249;
+  --data-title-size: 63px;
+  --data-title-line: 62px;
+  --data-figure-bg: #fffffc;
+  --data-figure-heading: #1b412f;
+  --data-figure-label: #396249;
+  --figure-heading-height: 59px;
+}
+
+.case-study--spotify-genre-prediction .data-artwork {
+  background-image: url("../../img/case-studies/spotify-genre-prediction/hero-background.png");
+}
+
+.spotify-pca {
+  --figure-width: 326px;
+  --figure-height: 254px;
+  --figure-left: 51px;
+  --figure-top: 53px;
+}
+
+.spotify-roc {
+  --figure-width: 364px;
+  --figure-height: 303px;
+  --figure-left: 400px;
+  --figure-top: 85px;
+  padding-bottom: 18px;
+}
+
+.spotify-plot {
+  position: relative;
+  overflow: hidden;
+}
+
+.spotify-plot img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Both plots use the original figure source and its Figma crop. */
+.pca-plot {
+  width: 100%;
+  aspect-ratio: 286 / 145;
+}
+
+.pca-plot img {
+  transform: translate(-89.1308%, 102.3291%)
+    rotate(6.9732deg) skewX(-0.0537deg) scale(4.308, 5.3947);
+}
+
+.spotify-pca .data-figure-caption {
+  min-height: 31px;
+}
+
+.roc-chart {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.roc-plot {
+  flex: 0 0 182px;
+  aspect-ratio: 182 / 207;
+}
+
+.roc-plot img {
+  transform: translate(-52.9908%, -36.2544%)
+    rotate(-5.9951deg) skewX(0.0098deg) scale(4.2624, 2.3863);
+}
+
+/* Genre legend */
+.roc-legend {
+  flex: 1;
+  min-width: 0;
+  border-collapse: collapse;
+  color: var(--data-ink);
+  text-align: left;
+  white-space: nowrap;
+  font: 10px/14px var(--case-mono);
+}
+
+.roc-legend thead th {
+  padding: 0 0 8px;
+  font: 9px/13px var(--case-mono);
+  color: var(--data-muted);
+}
+
+.roc-legend tbody th,
+.roc-legend tbody td {
+  height: 18px;
+  padding: 0;
+  font-weight: 400;
+}
+
+.roc-legend tbody th {
+  font: 10px/14px "Inter", Arial, sans-serif;
+}
+
+.roc-legend th:last-child,
+.roc-legend td:last-child {
+  text-align: right;
+}
+
+.genre-swatch {
+  display: inline-block;
+  width: 11px;
+  height: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.alternative { background-color: #1f77b4; }
+.anime { background-color: #ff7f0e; }
+.blues { background-color: #2ca02c; }
+.classical { background-color: #d62728; }
+.country { background-color: #9467bd; }
+.electronic { background-color: #8c564b; }
+.hip-hop { background-color: #e377c2; }
+.jazz { background-color: #7f7f7f; }
+.rap { background-color: #bcbd22; }
+.rock { background-color: #17becf; }
+
+@media (max-width: 460px) {
+  .roc-chart {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .roc-plot {
+    flex: none;
+    width: 100%;
+    max-width: 182px;
+    align-self: center;
+  }
+}

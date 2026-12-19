@@ -1,0 +1,258 @@
+/* Common layout for the two data science case studies */
+.case-study--data-science {
+  --data-serif: "Instrument Serif", Georgia, serif;
+  --facts-top: 28px;
+  color: var(--data-ink);
+}
+
+.case-study--data-science .case-study-header nav a {
+  color: var(--case-ink);
+}
+
+.case-study--data-science .case-study-header a[href="../projects.html"] {
+  color: var(--case-red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.case-study--data-science .case-study-main {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+
+/* Introduction */
+.case-study--data-science .case-study-intro {
+  padding: 38px 0 52px;
+  background-color: var(--data-wash);
+}
+
+.data-hero-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  border-top: 1px solid var(--facts-line);
+  padding-top: 27px;
+}
+
+.data-hero-label {
+  margin: 0;
+  color: var(--data-muted);
+  font: 13px/18px var(--case-mono);
+}
+
+.data-hero-copy h1 {
+  margin: 14px 0 24px;
+  color: var(--data-heading);
+  font: 400 var(--data-title-size)/var(--data-title-line) var(--data-serif);
+  letter-spacing: -2.2px;
+}
+
+.data-hero-description {
+  margin: 0;
+  max-width: 550px;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+/* Cover artwork */
+.data-artwork {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 814px;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: var(--data-heading);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.data-figure {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--figure-width);
+  margin: 0;
+  padding: 18px 20px 0;
+  background-color: var(--data-figure-bg);
+  box-shadow: 0 5px 6.5px rgba(13, 25, 16, 0.18);
+}
+
+.data-figure-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 14px;
+}
+
+.data-figure-label,
+.data-figure-caption {
+  margin: 0;
+  color: var(--data-figure-label);
+  font: 9px/13px var(--case-mono);
+}
+
+.data-figure-title {
+  margin: 0;
+  color: var(--data-figure-heading);
+  font: 400 27px/32px var(--data-serif);
+}
+
+.data-figure-caption {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+}
+
+/* Overview */
+.data-case-overview {
+  padding: 38px 0 64px;
+}
+
+.data-overview-inner {
+  border-top: 1px solid var(--facts-line);
+  padding-top: 27px;
+}
+
+.data-overview-inner h2 {
+  margin: 0 0 34px;
+  color: var(--data-heading);
+  text-align: center;
+  font: 400 57px/62px var(--data-serif);
+}
+
+.data-overview-inner .case-study-chapter-number {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--facts-label);
+  font: 13px/18px var(--case-mono);
+}
+
+.data-reading-column {
+  max-width: 814px;
+  margin: 0 auto;
+}
+
+.data-reading-column > p {
+  max-width: 784px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 25px;
+}
+
+.data-reading-column > p + p {
+  margin-top: 18px;
+}
+
+.data-case-footer {
+  padding: 35px 0 47px;
+  background-color: var(--data-wash);
+}
+
+.data-case-footer .case-study-shell {
+  display: flex;
+  padding-top: 20px;
+  border-top: 1px solid var(--facts-line);
+}
+
+.data-case-footer .case-study-back {
+  margin: 0;
+  letter-spacing: 0.5px;
+  text-decoration: underline;
+}
+
+/* Full-size composition from the desktop design */
+@media (min-width: 900px) {
+  .data-artwork {
+    display: block;
+    position: relative;
+    aspect-ratio: 814 / 430;
+    padding: 0;
+  }
+
+  .data-figure {
+    position: absolute;
+    top: var(--figure-top);
+    left: var(--figure-left);
+    height: var(--figure-height);
+  }
+
+  .data-figure-heading {
+    height: var(--figure-heading-height);
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 1280px) {
+  .data-hero-layout {
+    display: grid;
+    grid-template-columns: 288px minmax(0, 1fr);
+    align-items: stretch;
+    gap: 50px;
+  }
+
+  .data-hero-copy {
+    padding-right: 21px;
+    border-right: 1px solid var(--facts-line);
+  }
+
+  .data-hero-copy h1 {
+    margin-left: -2px;
+  }
+}
+
+@media (max-width: 768px) {
+  .case-study--data-science .case-study-main {
+    padding: 0;
+  }
+
+  .case-study--data-science .case-study-intro {
+    padding: 24px 0 32px;
+  }
+
+  .data-hero-copy h1 {
+    font-size: clamp(46px, 9vw, 63px);
+    line-height: 1;
+  }
+
+  .data-case-overview {
+    padding: 28px 0 40px;
+  }
+
+  .data-overview-inner h2 {
+    font-size: 46px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+
+  .case-study--data-science .case-study-facts {
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--facts-line);
+  }
+
+  .case-study--data-science .case-study-facts li {
+    padding: 12px 0;
+    border-top: 1px solid var(--facts-line);
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .case-study--data-science .case-study-facts strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--facts-label);
+    font: 13px/1.6 var(--case-mono);
+  }
+
+  .data-figure-title {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
