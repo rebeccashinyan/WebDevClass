@@ -55,10 +55,4 @@ if (intro && window.gsap && !reduceMotion.matches) {
       stagger: { each: 0.12 },
     }
   );
-
-  timeline.fromTo(
-    ".about-portrait img",
-    { opacity: 0 },
-    { opacity: 1, duration: 0.4, ease: "power2.out" }
-  );
 }
