@@ -1,8 +1,8 @@
 # Final Project
 
-## Live Website
-
 For my final project, I continued working on the personal portfolio website from my midterm.
+
+## Live Website
 
 [View my Final website](https://rebeccashinyan.github.io/WebDevClass/HW%20%26%20Projects/Final/)
 
