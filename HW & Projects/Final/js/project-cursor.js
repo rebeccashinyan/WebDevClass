@@ -1,16 +1,20 @@
-const projectsPage = document.querySelector(".projects-page");
+const cursorPage = document.body;
 const projectCursor = document.querySelector(".project-cursor");
 const customCursorMedia = window.matchMedia(
   "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)"
 );
 
 function hideProjectCursor() {
-  projectsPage.classList.remove("has-project-cursor");
+  cursorPage.classList.remove("has-project-cursor");
   projectCursor.classList.remove("is-interactive");
 }
 
-projectsPage.addEventListener("pointermove", (event) => {
-  if (!customCursorMedia.matches || event.pointerType !== "mouse") {
+cursorPage.addEventListener("pointermove", (event) => {
+  if (
+    !customCursorMedia.matches ||
+    event.pointerType !== "mouse" ||
+    event.target.closest("input, textarea")
+  ) {
     hideProjectCursor();
     return;
   }
@@ -20,7 +24,7 @@ projectsPage.addEventListener("pointermove", (event) => {
 
   const interactiveElement = event.target.closest("a[href], button:enabled");
   projectCursor.classList.toggle("is-interactive", Boolean(interactiveElement));
-  projectsPage.classList.add("has-project-cursor");
+  cursorPage.classList.add("has-project-cursor");
 });
 
 document.documentElement.addEventListener("pointerleave", hideProjectCursor);
