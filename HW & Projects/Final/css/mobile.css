@@ -70,7 +70,14 @@
   .video-tile.tall {
     flex: none;
     height: auto;
-    aspect-ratio: 16 / 9;
+    width: 100%;
+    aspect-ratio: auto;
+    background: transparent;
+  }
+
+  .project-filters {
+    width: 100%;
+    justify-content: flex-end;
   }
 
   .projects-title h1 {
@@ -89,6 +96,11 @@
 
   .project-group--data {
     padding-bottom: 40px;
+  }
+
+  .projects-footer h2 {
+    font-size: 46px;
+    line-height: 1.1;
   }
 
   .projects-footer-inner {
@@ -168,7 +180,6 @@
   }
 
   .about-skill-cards,
-  .about-journey-layout,
   .about-contact-layout {
     flex-direction: column;
   }
@@ -178,33 +189,69 @@
     min-height: 180px;
   }
 
+  .about-journey-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-journey h2 {
+    margin: 0;
+  }
+
   .about-journey h2 span {
     display: inline;
   }
 
   .about-experiences {
-    margin-top: 20px;
-    padding: 20px 0 0;
-    border-top: 1px solid var(--about-line);
-    border-left: 0;
+    --journey-wide-lead: 24px;
+    gap: 18px;
+    margin: 0 0 0 10px;
+    padding: 0;
+    border: 0;
   }
 
-  .about-experience {
-    flex-direction: column;
-    gap: 10px;
+  .about-experience,
+  .about-experience:nth-child(even) {
+    --journey-lead: var(--journey-wide-lead);
+    gap: 0;
+  }
+
+  .about-experience-card {
+    grid-template-columns: minmax(0, 1fr) 80px;
     min-height: 0;
-    padding-right: 0;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .about-experience-card .about-dates {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    margin: 0;
   }
 
   .about-experience h3 {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin: 0;
     font-size: 30px;
     line-height: 1.12;
   }
 
   .about-company-logo {
-    flex: none;
-    width: 104px;
-    margin-top: 0;
+    grid-column: 2;
+    grid-row: 1;
+    width: 80px;
+    margin: 0;
+  }
+
+  .about-experience-description {
+    grid-row: 3;
+  }
+
+  .about-contact h2 {
+    font-size: 46px;
+    line-height: 1.1;
   }
 
   .about-contact-form {
@@ -229,5 +276,234 @@
 
   .case-study-main {
     padding: 28px 0 48px;
+  }
+
+  /* Product design case studies */
+  .case-study--with-chapter-nav {
+    --mobile-case-heading: var(--case-ink);
+    --mobile-case-paper: white;
+    --facts-line: var(--case-line);
+    --facts-label: var(--case-red);
+  }
+
+  .case-study--goal-mountain {
+    --mobile-case-heading: #213928;
+    --mobile-case-paper: #f5f7f2;
+    --facts-line: #c7d5c9;
+    --facts-label: #466452;
+  }
+
+  .case-study--sakura-matcha {
+    --mobile-case-heading: #3f2923;
+    --mobile-case-paper: #f7efe8;
+    --facts-line: #766052;
+    --facts-label: #745547;
+  }
+
+  .case-study--behind-the-trend {
+    --mobile-case-heading: #211d18;
+    --mobile-case-paper: #fcfaf5;
+    --facts-line: #d8d0be;
+    --facts-label: #635947;
+  }
+
+  .case-study--with-chapter-nav .case-study-intro {
+    padding: 20px 16px 24px;
+    background-color: var(--mobile-case-paper);
+  }
+
+  .case-study--with-chapter-nav .case-study-intro > p:first-child {
+    margin: 0;
+    color: var(--facts-label);
+    font: 13px/18px var(--case-mono);
+  }
+
+  .case-study--with-chapter-nav h1 {
+    margin: 12px 0 16px;
+    color: var(--mobile-case-heading);
+    font: 400 48px/1 "Instrument Serif", Georgia, serif;
+  }
+
+  .case-study--with-chapter-nav article > section {
+    padding: 28px 16px 24px;
+    scroll-margin-top: 58px;
+    border-bottom: 1px solid var(--facts-line);
+  }
+
+  .case-study--with-chapter-nav article > section h2 {
+    margin: 0 0 18px;
+    color: var(--mobile-case-heading);
+    font: 400 38px/1.1 "Instrument Serif", Georgia, serif;
+  }
+
+  .case-study--with-chapter-nav article h3 {
+    margin: 22px 0 10px;
+    font: 400 28px/1.15 "Instrument Serif", Georgia, serif;
+  }
+
+  .case-study--with-chapter-nav article h4,
+  .case-study--with-chapter-nav article h5 {
+    margin: 20px 0 10px;
+    font: 400 23px/1.2 "Instrument Serif", Georgia, serif;
+  }
+
+  .case-study--with-chapter-nav article p,
+  .case-study--with-chapter-nav article li {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .case-study--with-chapter-nav .case-study-chapter-number {
+    display: block;
+    margin-bottom: 6px;
+    font: 13px/18px var(--case-mono);
+  }
+
+  .case-study--with-chapter-nav article section ul,
+  .case-study--with-chapter-nav article section ol {
+    padding-left: 20px;
+  }
+
+  .case-study--with-chapter-nav article img,
+  .case-study--with-chapter-nav article video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px auto;
+  }
+
+  .case-study--with-chapter-nav article figure {
+    min-width: 0;
+    margin: 20px 0;
+  }
+
+  .case-study--with-chapter-nav article figcaption {
+    margin: 8px 0;
+    font: 13px/18px var(--case-mono);
+    text-align: center;
+  }
+
+  .case-study--with-chapter-nav article table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+
+  .case-study--with-chapter-nav article th,
+  .case-study--with-chapter-nav article td {
+    padding: 8px;
+    border: 1px solid var(--facts-line);
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .case-study--with-chapter-nav article .case-study-facts {
+    margin: 24px 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--facts-line);
+  }
+
+  .case-study--with-chapter-nav .case-study-facts li {
+    padding: 12px 0;
+    border-top: 1px solid var(--facts-line);
+  }
+
+  .case-study--with-chapter-nav .case-study-facts strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--facts-label);
+    font: 13px/18px var(--case-mono);
+  }
+
+  /* Hero and chapter galleries */
+  .case-study--with-chapter-nav .case-study-hero-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 20px;
+    align-items: start;
+  }
+
+  .case-study--with-chapter-nav .case-study-hero-images img {
+    width: 100%;
+    margin: 0;
+  }
+
+  .case-study--goal-mountain .case-study-hero-images,
+  .case-study--sakura-matcha .case-study-hero-images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-study--sakura-matcha .case-study-hero-images img:first-child {
+    grid-row: span 2;
+  }
+
+  .case-study--behind-the-trend .case-study-hero-images {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .case-study--sakura-matcha .case-study-chapter {
+    background: #1f1814;
+    color: #fcf3eb;
+  }
+
+  .case-study--sakura-matcha #problem,
+  .case-study--sakura-matcha #final-experience {
+    background-color: #292019;
+  }
+
+  .case-study--sakura-matcha .case-study-chapter h2 {
+    color: inherit;
+  }
+
+  .case-study--sakura-matcha .case-study-facts strong,
+  .case-study--sakura-matcha .case-study-chapter-number {
+    color: #e9c8b6;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow .case-study-screens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .case-study--behind-the-trend .case-study-prototype-flow figure {
+    flex: 0 1 45%;
+    margin: 0;
+  }
+
+  /* Chapter navigation and reading progress */
+  .case-study-chapter-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 8px 0;
+  }
+
+  .case-study-chapter-nav a {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .case-study-reading-progress.is-ready {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    flex: 0 0 96px;
+    gap: 6px;
+    padding-right: 6px;
+    background-color: white;
+  }
+
+  .case-study--with-chapter-nav article > section:only-of-type {
+    min-height: 50vh;
   }
 }
