@@ -270,6 +270,7 @@
 
 .project-meta p:last-child {
   line-height: 24px;
+  display: none;
 }
 
 /* Footer */
